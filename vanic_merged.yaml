@@ -1,7 +1,7 @@
 # 合并 Vanic24/VPN 订阅（含 MIX）
 # 源: 8EB, 9PB, Lifetime, Sub3, Filter, MIX
-# 生成时间: 2026-12-04 20:46:14
-# 节点: 205 (去重前 215)  策略组: 8
+# 生成时间: 2026-12-05 07:39:26
+# 节点: 203 (去重前 213)  策略组: 8
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -10,131 +10,23 @@ log-level: warning
 ipv6: true
 external-controller: 127.0.0.1:9090
 proxies:
-- type: socks5
-  name: 🇹🇭 TH-1 | 8EB
-  server: 103.14.164.202
-  port: 42000
-  username: cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA
-- type: vmess
-  name: 🇯🇵 JP-1 | 8EB
-  server: rpn83.linuxlh.xin
-  port: 16617
-  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
-- type: socks5
-  name: 🇰🇷 KR-1 | 8EB
-  server: 59.11.209.162
-  port: 1080
-  username: Og
-- type: vmess
-  name: 🇸🇬 SG-1 | 8EB
-  server: rpn83.linuxlh.xin
-  port: 16618
-  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
 - type: vless
-  name: 🇷🇺 RU-1 | 8EB
-  server: 7b1906t.nl17.h1clayd.lol
-  port: 443
-  uuid: 7789434d-eaf7-46f6-9105-0875980204b6
+  name: 🇹🇼 TW-1 | 8EB
+  server: free.fugui.lol
+  port: 47396
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
   udp: true
   flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: false
-  servername: 7b1906t.nl17.h1clayd.lol
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 8xkPH9-vnwBNjx8J1zduWlwSqvcG1JL1BI_3ZPhdMyA
-    short-id: de2f871437616035
-  network: tcp
-- type: vless
-  name: 🇷🇺 RU-2 | 8EB
-  server: a58n97qm.newdomain.pro
-  port: 443
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: noda2.worldfly.io
+  servername: swdist.apple.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8
-    short-id: 24bdc58c105351b9
-  network: tcp
-- type: socks5
-  name: 🇵🇭 PH-1 | 8EB
-  server: 103.18.230.166
-  port: 42000
-  username: dW0zdjh6a2w6anBtcXNjdGM
-- type: vless
-  name: 🇺🇸 US-1 | 8EB
-  server: api.videobereg.cc
-  port: 443
-  uuid: fac56a32-99c9-4a99-b617-2226513bc733
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: api.videobereg.cc
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  network: tcp
-- type: socks5
-  name: 🇫🇷 FR-1 | 8EB
-  server: 144.56.22.78
-  port: 42000
-  username: TDh3UDNrUXg6Wm41bVI3dkE
-- type: vless
-  name: 🇷🇺 RU-3 | 8EB
-  server: 45.92.143.2
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: f309e0t.fi24.h1clayd.shop
-  client-fingerprint: safari
-  reality-opts:
-    public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
-    short-id: 6fddab1e1e358290
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
   network: tcp
 - type: vless
-  name: 🇳🇱 NL-1 | 8EB
-  server: assets.mediahubcorp.uk
-  port: 443
-  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: assets.mediahubcorp.uk
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: media.v2.ObjectService
-  alpn:
-  - h2
-  serviceName: media.v2.ObjectService
-  mode: gun
-- type: vless
-  name: 🇨🇦 CA-1 | 8EB
+  name: 🇹🇼 TW-2 | 8EB
   server: free.fugui.lol
   port: 51283
   uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
@@ -143,38 +35,63 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: swdist.apple.com
-  client-fingerprint: edge
+  client-fingerprint: chrome
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
     short-id: fa514b83
   network: tcp
-- type: ss
-  name: 🇩🇪 DE-1 | 8EB
-  server: 47.254.149.88
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 - type: vless
-  name: 🇨🇳 CN-1 | 8EB
-  server: barbered-mattocks.video-streams.org
+  name: 🇺🇸 US-1 | 8EB
+  server: guessable-turnpikes.cdn-content.com
   port: 443
-  uuid: 1f74df28-f4c8-44ad-8a14-f10d003a05cc
+  uuid: 2a436524-4dd2-49bc-a5f4-3a22d313c6e8
   udp: true
   tls: true
   skip-cert-verify: false
-  servername: barbered-mattocks.video-streams.org
+  servername: guessable-turnpikes.cdn-content.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: barbered-mattocks.video-streams.org
+      Host: guessable-turnpikes.cdn-content.com
+- type: vless
+  name: 🇷🇺 RU-1 | 8EB
+  server: 176.114.83.136
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
+  network: tcp
+- type: vless
+  name: 🇯🇵 JP-1 | 8EB
+  server: www.visa.com.hk
+  port: 443
+  uuid: fbef0181-7398-41da-9862-98344df04ad4
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: jp-osa.862400.xyz
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /announcement
+    headers:
+      Host: jp-osa.862400.xyz
+- type: ss
+  name: 🇪🇸 ES-1 | 8EB
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vmess
-  name: 🇮🇳 IN-1 | 8EB
-  server: rpn83.linuxlh.xin
-  port: 16626
-  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
+  name: 🇬🇧 GB-1 | 8EB
+  server: r5g9m.xiaoyan.io
+  port: 16645
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
   alterId: 0
   cipher: auto
   network: ws
@@ -182,93 +99,61 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
-- type: socks5
-  name: 🇬🇧 GB-1 | 8EB
-  server: 94.194.164.203
-  port: 62000
-  username: clZra3JhcVQ6Mmo3Q0NaUWI
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: ss
+  name: 🇪🇸 ES-2 | 8EB
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇪🇸 ES-3 | 8EB
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vless
   name: 🇬🇧 GB-2 | 8EB
-  server: 87.58.203.19
-  port: 8443
-  uuid: 3dd66821-7091-49b5-96c1-32e97f9a8951
+  server: 195.72.166.251
+  port: 443
+  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
   udp: true
   flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: false
-  servername: nl8.zelviroi.org
+  servername: www.lloydsbankinggroup.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
-    short-id: 7da3ba09a037e956
+    public-key: RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk
+    short-id: 25349b36802f
   network: tcp
 - type: vless
-  name: 🇺🇸 US-2 | 8EB
-  server: 185.134.203.106
-  port: 443
-  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+  name: 🇹🇼 TW-3 | 8EB
+  server: free.fugui.lol
+  port: 19482
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
   udp: true
   flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: false
-  servername: api.vk.me
-  client-fingerprint: firefox
+  servername: swdist.apple.com
+  client-fingerprint: ios
   reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
   network: tcp
-- type: vless
-  name: 🇺🇸 US-3 | 8EB
-  server: ghosts-spasm.quick-cdn.net
-  port: 443
-  uuid: e97724c5-af7a-422f-af7c-713c4d5e6979
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: ghosts-spasm.quick-cdn.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-  alpn:
-  - http/1.1
-- type: vless
-  name: 🇷🇺 RU-4 | 8EB
-  server: 107.150.93.52
-  port: 443
-  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: 30b206c7.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-- type: vless
-  name: 🇷🇺 RU-5 | 8EB
-  server: 45.15.186.177
-  port: 23545
-  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: fi-1.udpstream.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
-    short-id: 4c9499e6fc251e0c
-  network: tcp
-- type: socks5
-  name: 🇭🇰 HK-1 | 8EB
-  server: 183.60.148.6
-  port: 20000
-  username: Og
 - type: ss
-  name: 🇪🇸 ES-1 | 8EB
-  server: 202.50.253.63
+  name: 🇪🇸 ES-4 | 8EB
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇪🇸 ES-5 | 8EB
+  server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -283,262 +168,11 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: glyphs.larchstatic.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: c41e35299956dfb4
   network: tcp
-- type: ss
-  name: 🇳🇱 NL-2 | 8EB
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇪🇸 ES-2 | 8EB
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇨🇾 CY-1 | 8EB
-  server: 45.92.143.2
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: f309e0t.fi24.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
-    short-id: 6fddab1e1e358290
-  network: tcp
-- type: vless
-  name: 🇳🇱 NL-3 | 8EB
-  server: panel-kh.dayzgame.xyz
-  port: 2087
-  uuid: f4706d95-5274-4150-9bf0-e8c4749feb9c
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: panel-kh.dayzgame.xyz
-  client-fingerprint: chrome
-  network: xhttp
-  alpn:
-  - h2
-  - http/1.1
-  mode: auto
-- type: ss
-  name: 🇨🇾 CY-2 | 8EB
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇳🇱 NL-4 | 8EB
-  server: 201.34.142.108
-  port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: xhttp
-  mode: auto
-- type: ss
-  name: 🇺🇸 US-4 | 8EB
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇪🇸 ES-3 | 8EB
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇺🇸 US-5 | 8EB
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: ba194666-1efe-4cbb-ac8f-b5dc37d95bcb
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- type: socks5
-  name: 🇺🇸 US-6 | 8EB
-  server: by-us-fmt-5-edge-3.bringyour.com
-  port: 7147
-  username: MDZIMlZLTUwyS1BDMkI5R1FFR0ZKUlFTTVJLSU1EOFNMMEkyNk5IRk9MRk0xNEpMODk5VjVFSEVONDp4
-- type: ss
-  name: 🇪🇸 ES-4 | 8EB
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇪🇸 ES-5 | 8EB
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇺🇸 US-7 | 8EB
-  server: 45.92.143.2
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: f309e0t.fi24.h1clayd.shop
-  client-fingerprint: ios
-  reality-opts:
-    public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
-    short-id: 6fddab1e1e358290
-  network: tcp
-- type: vless
-  name: 🇨🇦 CA-2 | 8EB
-  server: 196.196.148.227
-  port: 443
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: f3bca5t.se5.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: -3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo
-    short-id: 7a1d77c38b46e553
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-8 | 8EB
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  serviceName: 99f2107b03f8
-  mode: gun
-- type: vless
-  name: 🇪🇸 ES-6 | 8EB
-  server: 196.196.149.34
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: 35295cx.us8.h1clayd.click
-  client-fingerprint: qq
-  reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇮🇱 IL-1 | 8EB
-  server: 21fe89t.de35.h1clayd.shop
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: 21fe89t.de35.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: e8ad90b7cad2ed75
-  network: tcp
-- type: vless
-  name: 🇩🇪 DE-2 | 8EB
-  server: 153.56.231.182
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: 21fe89t.de35.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: e8ad90b7cad2ed75
-  network: tcp
-- type: vless
-  name: 🇬🇧 GB-3 | 8EB
-  server: 87.58.203.18
-  port: 8443
-  uuid: 0f60907a-df25-494c-acc1-9adf15abeb3c
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: nl8.zelviroi.org
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
-    short-id: 7da3ba09a037e956
-  network: tcp
-- type: vless
-  name: 🇦🇪 AE-1 | 8EB
-  server: 196.196.148.247
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-    short-id: 3fa7061ba75a8305
-  network: tcp
-- type: ss
-  name: 🇩🇪 DE-3 | 8EB
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- type: vless
-  name: 🇨🇦 CA-3 | 8EB
-  server: ooo.000-3.kdns.fr
-  port: 443
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: ooo.000-3.kdns.fr
-  client-fingerprint: chrome
-  network: xhttp
-  alpn:
-  - h2
-  mode: auto
 - type: vless
   name: 🇮🇹 IT-2 | 8EB
   server: 217.60.57.76
@@ -549,64 +183,358 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: c41e35299956dfb4
   network: tcp
+- type: vless
+  name: 🇺🇸 US-2 | 8EB
+  server: 107.150.93.52
+  port: 443
+  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: 30b206c7.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+- type: ss
+  name: 🇪🇸 ES-6 | 8EB
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: ss
   name: 🇪🇸 ES-7 | 8EB
-  server: 202.50.253.27
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: hysteria2
+  name: 🇮🇹 IT-3 | 8EB
+  server: genshin-v4-italy.damaoooo.com
+  port: 40000
+  password: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
+  udp: true
+  servername: genshin-v4-italy.damaoooo.com
+- type: socks5
+  name: 🇺🇸 US-3 | 8EB
+  server: disp.oxylabs.io
+  port: 8001
+  username: dXNlci1kaXNwXzdiZmNlMWU1OkVseXNpYTIwMDA5PQ
+- type: socks5
+  name: 🇲🇽 MX-1 | 8EB
+  server: 94.194.165.32
+  port: 62000
+  username: UXlWZG81a3M6bGNGYThkVEg
+- type: vless
+  name: 🇺🇸 US-4 | 8EB
+  server: 185.134.203.106
+  port: 443
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: api.vk.me
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  network: tcp
+- type: ss
+  name: 🇪🇸 ES-8 | 8EB
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: socks5
-  name: 🇷🇴 RO-1 | 8EB
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7171
-  username: MDZIMlJNTEM0RFVVUjJMM1BDMjFVU0hMSTVFOFVOTkRJUTExUTdKQkE2SjlMTDRJT084MkVSUklUNDp4
-- type: ss
-  name: 🇯🇵 JP-2 | 8EB
-  server: a.xstupid.com
-  port: 443
-  cipher: aes-128-gcm
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
-  udp: true
+  name: 🇺🇸 US-5 | 8EB
+  server: 183.60.148.6
+  port: 20000
+  username: Og
+- type: socks5
+  name: 🇹🇭 TH-1 | 8EB
+  server: 104.234.70.82
+  port: 42000
+  username: cm50Mkw0WE86S1Q1aGlVOG8
+- type: socks5
+  name: 🇮🇩 ID-1 | 8EB
+  server: 203.84.138.59
+  port: 62000
+  username: OXRjakxwMlc6UlJXdFg2WFA
 - type: vless
-  name: 🇷🇺 RU-6 | 8EB
-  server: 201.34.142.108
-  port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  name: 🇮🇹 IT-4 | 8EB
+  server: 217.60.57.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   udp: true
+  flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: false
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇳🇱 NL-5 | 8EB
-  server: 45.82.56.179
-  port: 443
-  uuid: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: www.samsung.com
+  servername: glyphs.larchstatic.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: 3cOcypCAxeuHDIZW6e55zqdjWoJ4H0FH7T77ipFzTDg
-    short-id: 7295f4a3
-  network: xhttp
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  network: tcp
+- type: socks5
+  name: 🇵🇭 PH-1 | 8EB
+  server: 103.18.230.167
+  port: 42000
+  username: dXBudGk0bHo6MWl2cmVsNXU
+- type: vmess
+  name: 🇺🇸 US-6 | 8EB
+  server: b3z1a.xiaoyan.io
+  port: 16648
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: vmess
+  name: 🇺🇸 US-7 | 8EB
+  server: r5g9m.xiaoyan.io
+  port: 16648
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: vless
+  name: 🇧🇷 BR-1 | 8EB
+  server: 144.34.171.49
+  port: 443
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: vpn.pokertool.site
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /ws-70a22f9c78d4cfa9
+    headers:
+      Host: vpn.pokertool.site
+- type: vmess
+  name: 🇬🇧 GB-3 | 8EB
+  server: b3z1a.xiaoyan.io
+  port: 16645
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: vmess
+  name: 🇺🇸 US-8 | 8EB
+  server: US032010.westmgreen.com
+  port: 443
+  uuid: 9fbdc725-5523-457c-a6f6-923073237162
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032010.westmgreen.com
+  servername: US032010.westmgreen.com
 - type: ss
-  name: 🇨🇦 CA-4 | 8EB
+  name: 🇲🇾 MY-1 | 8EB
+  server: 47.254.200.156
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+  udp: true
+- type: vless
+  name: 🇫🇷 FR-1 | 8EB
+  server: 45.67.215.59
+  port: 443
+  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: mama147.baklajann.ru
+  client-fingerprint: chrome
+  network: xhttp
+- type: vless
+  name: 🇳🇱 NL-1 | 8EB
+  server: 185.134.203.106
+  port: 443
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: api.vk.me
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  network: tcp
+- type: ss
+  name: 🇩🇪 DE-1 | 8EB
+  server: 47.254.171.1
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- type: vless
+  name: 🇳🇱 NL-2 | 8EB
+  server: www.visa.com.hk
+  port: 443
+  uuid: fbef0181-7398-41da-9862-98344df04ad4
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: nl-ams.862400.xyz
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /announcement
+    headers:
+      Host: nl-ams.862400.xyz
+- type: vmess
+  name: 🇭🇰 HK-1 | 8EB
+  server: r5g9m.xiaoyan.io
+  port: 16622
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: anytls
+  name: 🇹🇼 TW-4 | 8EB
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  skip-cert-verify: true
+  servername: docs.microsoft.com
+- type: socks5
+  name: 🇻🇳 VN-1 | 8EB
+  server: 103.184.113.190
+  port: 62000
+  username: cVQ0NkRaTHY6akhzSzJncXM
+- type: socks5
+  name: 🇹🇭 TH-2 | 8EB
+  server: 103.14.164.30
+  port: 42000
+  username: cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA
+- type: vmess
+  name: 🇭🇰 HK-2 | 8EB
+  server: b3z1a.xiaoyan.io
+  port: 16622
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: vmess
+  name: 🇭🇰 HK-3 | 8EB
+  server: b3z1a.xiaoyan.io
+  port: 16632
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: vmess
+  name: 🇹🇼 TW-5 | 8EB
+  server: r5g9m.xiaoyan.io
+  port: 16616
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+- type: anytls
+  name: 🇭🇰 HK-4 | 8EB
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  skip-cert-verify: true
+  servername: images.ctfassets.net
+- type: ss
+  name: 🇪🇸 ES-9 | 8EB
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇪🇸 ES-10 | 8EB
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: anytls
+  name: 🇺🇸 US-9 | 8EB
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: docs.microsoft.com
+- type: vless
+  name: 🇺🇸 US-10 | 8EB
+  server: api.videobereg.cc
+  port: 443
+  uuid: a5848112-56cc-432b-83b5-9f00e2064c4b
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: api.videobereg.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  network: tcp
+- type: socks5
+  name: 🇫🇷 FR-2 | 8EB
+  server: 144.56.22.78
+  port: 42000
+  username: TDh3UDNrUXg6Wm41bVI3dkE
+- type: anytls
   name: 🇸🇬 SG-1 | 9PB
-  server: jko67tkxe.hk-node.552213.xyz
+  server: jbpgzw7ce.hk-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -615,7 +543,7 @@ proxies:
   servername: hk-ssl.552213.xyz
 - type: vless
   name: 🇭🇰 HK-1 | 9PB
-  server: t9orm8oue.hk-node.552213.xyz
+  server: 9180x9mue.hk-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -630,14 +558,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇭🇰 HK-2 | 9PB
-  server: 3sqyojf7e.hk-node.552213.xyz
+  server: ownwilg8e.hk-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: hk-ssl.552213.xyz
 - type: vless
   name: 🇺🇸 US-1 | 9PB
-  server: d55v3vlfe.cloudflare.182682.xyz
+  server: mbh3qshve.cloudflare.182682.xyz
   port: 443
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -653,7 +581,7 @@ proxies:
   ech: cloudflare-ech.com+https://doh.pub/dns-query
 - type: vless
   name: 🇺🇸 US-2 | 9PB
-  server: 80clufjhe.cloudflare.182682.xyz
+  server: 7ofkk45ne.cloudflare.182682.xyz
   port: 443
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -669,7 +597,7 @@ proxies:
   ech: cloudflare-ech.com+https://doh.pub/dns-query
 - type: vless
   name: 🇨🇦 CA-1 | 9PB
-  server: 14zmje0ee.cloudflare.182682.xyz
+  server: j8ap3v2ee.cloudflare.182682.xyz
   port: 443
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -685,7 +613,7 @@ proxies:
   ech: cloudflare-ech.com+https://doh.pub/dns-query
 - type: anytls
   name: 🇸🇬 SG-2 | 9PB
-  server: pf0aqc03e.sg-node.552213.xyz
+  server: c6ezfnwie.sg-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -694,7 +622,7 @@ proxies:
   servername: sg-ssl.552213.xyz
 - type: vless
   name: 🇸🇬 SG-3 | 9PB
-  server: 7lik9u94e.sg-node.552213.xyz
+  server: 208bnzgge.sg-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -709,14 +637,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇸🇬 SG-4 | 9PB
-  server: 8dv0jlj0e.sg-node.552213.xyz
+  server: eogb6xp2e.sg-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: sg-ssl.552213.xyz
 - type: anytls
   name: 🇺🇸 US-3 | 9PB
-  server: ljr4pjzye.usp-node.552213.xyz
+  server: esf4aviae.usp-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -725,7 +653,7 @@ proxies:
   servername: usp-ssl.552213.xyz
 - type: vless
   name: 🇺🇸 US-4 | 9PB
-  server: 5nnmiie6e.usp-node.552213.xyz
+  server: lo8sw5tie.usp-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -740,14 +668,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇺🇸 US-5 | 9PB
-  server: 9jii83mfe.usp-node.552213.xyz
+  server: wuya4q9te.usp-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usp-ssl.552213.xyz
 - type: anytls
   name: 🇩🇪 DE-1 | 9PB
-  server: nbf6s0kie.de-node.552213.xyz
+  server: w99r9oyfe.de-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -756,7 +684,7 @@ proxies:
   servername: de-ssl.552213.xyz
 - type: vless
   name: 🇩🇪 DE-2 | 9PB
-  server: 2m08bbxve.de-node.552213.xyz
+  server: ei2dzv2ae.de-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -771,14 +699,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇩🇪 DE-3 | 9PB
-  server: qtq8vsm0e.de-node.552213.xyz
+  server: p00d8frqe.de-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: de-ssl.552213.xyz
 - type: anytls
   name: 🇬🇧 GB-1 | 9PB
-  server: 0fw2w5ete.uk-node.552213.xyz
+  server: svxopk3le.uk-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -787,7 +715,7 @@ proxies:
   servername: uk-ssl.552213.xyz
 - type: vless
   name: 🇬🇧 GB-2 | 9PB
-  server: o435rmgse.uk-node.552213.xyz
+  server: 1mutikyhe.uk-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -802,14 +730,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇬🇧 GB-3 | 9PB
-  server: 4qoenjtqe.uk-node.552213.xyz
+  server: yq7rzmroe.uk-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: uk-ssl.552213.xyz
 - type: anytls
   name: 🇯🇵 JP-1 | 9PB
-  server: 1zk4jqbhe.jp-node.552213.xyz
+  server: r3kh9a0qe.jp-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -818,7 +746,7 @@ proxies:
   servername: jp-ssl.552213.xyz
 - type: vless
   name: 🇯🇵 JP-2 | 9PB
-  server: 5ylgt1nke.jp-node.552213.xyz
+  server: cv03g8a9e.jp-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -833,14 +761,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇯🇵 JP-3 | 9PB
-  server: licun0u9e.jp-node.552213.xyz
+  server: 5o8z5amee.jp-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: jp-ssl.552213.xyz
 - type: anytls
   name: 🇺🇸 US-6 | 9PB
-  server: fxbcg1bze.usc-node.552213.xyz
+  server: 43wnhq0ue.usc-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -849,7 +777,7 @@ proxies:
   servername: usc-ssl.552213.xyz
 - type: vless
   name: 🇺🇸 US-7 | 9PB
-  server: 1vf5wht6e.usc-node.552213.xyz
+  server: 9p2a6md9e.usc-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -864,14 +792,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇺🇸 US-8 | 9PB
-  server: 4go3in7re.usc-node.552213.xyz
+  server: e2kfwjeqe.usc-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usc-ssl.552213.xyz
 - type: anytls
   name: 🇫🇷 FR-1 | 9PB
-  server: qf72w09we.fr-node.552213.xyz
+  server: i3hgtyt0e.fr-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -880,7 +808,7 @@ proxies:
   servername: fr-ssl.552213.xyz
 - type: vless
   name: 🇫🇷 FR-2 | 9PB
-  server: zg91j5q2e.fr-node.552213.xyz
+  server: f9tqp2vbe.fr-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -895,14 +823,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇫🇷 FR-3 | 9PB
-  server: uzndkuw8e.fr-node.552213.xyz
+  server: kuthc68ie.fr-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: fr-ssl.552213.xyz
 - type: anytls
   name: 🇮🇹 IT-1 | 9PB
-  server: wr0t15twe.it-node.552213.xyz
+  server: s9fwlikye.it-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -911,7 +839,7 @@ proxies:
   servername: it-ssl.552213.xyz
 - type: vless
   name: 🇮🇹 IT-2 | 9PB
-  server: enk3ob8he.it-node.552213.xyz
+  server: kj54wmf3e.it-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -926,14 +854,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇮🇹 IT-3 | 9PB
-  server: 584li82re.it-node.552213.xyz
+  server: 69mdsn88e.it-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: it-ssl.552213.xyz
 - type: anytls
   name: 🇦🇪 AE-1 | 9PB
-  server: xs914kkye.ae-node.552213.xyz
+  server: 6a4bzjjfe.ae-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -942,7 +870,7 @@ proxies:
   servername: ae-ssl.552213.xyz
 - type: vless
   name: 🇦🇪 AE-2 | 9PB
-  server: 8h8b8vyfe.ae-node.552213.xyz
+  server: 5o270b7we.ae-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -957,14 +885,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇦🇪 AE-3 | 9PB
-  server: w880vahue.ae-node.552213.xyz
+  server: 832bxq3de.ae-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: ae-ssl.552213.xyz
 - type: anytls
   name: 🇮🇱 IL-1 | 9PB
-  server: 8pfk2atye.il-node.552213.xyz
+  server: uiqufy6ee.il-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -973,7 +901,7 @@ proxies:
   servername: il-ssl.552213.xyz
 - type: vless
   name: 🇮🇱 IL-2 | 9PB
-  server: 31vh1ucve.il-node.552213.xyz
+  server: 2m8zd98qe.il-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -988,14 +916,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇮🇱 IL-3 | 9PB
-  server: 0wvn1gyze.il-node.552213.xyz
+  server: 9outc0q6e.il-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: il-ssl.552213.xyz
 - type: anytls
   name: 🇯🇵 JP-4 | 9PB
-  server: zqydow4ee.jpwy-node.552213.xyz
+  server: wonf7c3te.jpwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1004,7 +932,7 @@ proxies:
   servername: jpwy-ssl.552213.xyz
 - type: vless
   name: 🇯🇵 JP-5 | 9PB
-  server: jp4kw301e.jpwy-node.552213.xyz
+  server: 1295l5d4e.jpwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1019,14 +947,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇯🇵 JP-6 | 9PB
-  server: 2ktw0sbge.jpwy-node.552213.xyz
+  server: k5j5jngde.jpwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: jpwy-ssl.552213.xyz
 - type: anytls
   name: 🇹🇭 TH-1 | 9PB
-  server: kf9fsci6e.thwy-node.552213.xyz
+  server: 7m57999se.thwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1035,7 +963,7 @@ proxies:
   servername: thwy-ssl.552213.xyz
 - type: vless
   name: 🇹🇭 TH-2 | 9PB
-  server: 84lv1boee.thwy-node.552213.xyz
+  server: gqemu2t6e.thwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1050,14 +978,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇹🇭 TH-3 | 9PB
-  server: j8pa2fmbe.thwy-node.552213.xyz
+  server: u4elorwye.thwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: thwy-ssl.552213.xyz
 - type: anytls
   name: 🇧🇷 BR-1 | 9PB
-  server: jw9solt4e.brwy-node.552213.xyz
+  server: moef16rqe.brwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1066,7 +994,7 @@ proxies:
   servername: brwy-ssl.552213.xyz
 - type: vless
   name: 🇧🇷 BR-2 | 9PB
-  server: wvde1dl7e.brwy-node.552213.xyz
+  server: 4fc4syj5e.brwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1081,14 +1009,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇧🇷 BR-3 | 9PB
-  server: 2s4g0uzle.brwy-node.552213.xyz
+  server: 7i7m70yue.brwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: brwy-ssl.552213.xyz
 - type: anytls
   name: 🇳🇬 NG-1 | 9PB
-  server: r6x8zss6e.ngwy-node.552213.xyz
+  server: adswheq7e.ngwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1097,7 +1025,7 @@ proxies:
   servername: ngwy-ssl.552213.xyz
 - type: vless
   name: 🇳🇬 NG-2 | 9PB
-  server: 6k0nwerbe.ngwy-node.552213.xyz
+  server: 7c4z3zb0e.ngwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1112,14 +1040,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇳🇬 NG-3 | 9PB
-  server: wuov44l4e.ngwy-node.552213.xyz
+  server: rab8xfvfe.ngwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: ngwy-ssl.552213.xyz
 - type: anytls
   name: 🇰🇬 KG-1 | 9PB
-  server: ewjcy9cge.kgwy-node.552213.xyz
+  server: ejt9tlc1e.kgwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1128,7 +1056,7 @@ proxies:
   servername: kgwy-ssl.552213.xyz
 - type: vless
   name: 🇰🇬 KG-2 | 9PB
-  server: f1hr2l9ee.kgwy-node.552213.xyz
+  server: w5c2r3w9e.kgwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1143,14 +1071,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇰🇬 KG-3 | 9PB
-  server: c7qytjmke.kgwy-node.552213.xyz
+  server: glvv99l4e.kgwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: kgwy-ssl.552213.xyz
 - type: anytls
   name: 🇷🇴 RO-1 | 9PB
-  server: djqd7uzee.rowy-node.552213.xyz
+  server: 1znna9s7e.rowy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1159,7 +1087,7 @@ proxies:
   servername: rowy-ssl.552213.xyz
 - type: vless
   name: 🇷🇴 RO-2 | 9PB
-  server: ecr4m975e.rowy-node.552213.xyz
+  server: 65e0fvvxe.rowy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1174,14 +1102,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇷🇴 RO-3 | 9PB
-  server: 9if0g7bde.rowy-node.552213.xyz
+  server: dpjqe63re.rowy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: rowy-ssl.552213.xyz
 - type: anytls
   name: 🇲🇰 MK-1 | 9PB
-  server: 5b0e321ce.mkwy-node.552213.xyz
+  server: vibqe65ke.mkwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1190,7 +1118,7 @@ proxies:
   servername: mkwy-ssl.552213.xyz
 - type: vless
   name: 🇲🇰 MK-2 | 9PB
-  server: 0o168ouoe.mkwy-node.552213.xyz
+  server: rq3iwf1ke.mkwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1205,14 +1133,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇲🇰 MK-3 | 9PB
-  server: vb0yyqwpe.mkwy-node.552213.xyz
+  server: 628356e5e.mkwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: mkwy-ssl.552213.xyz
 - type: anytls
   name: 🇸🇮 SI-1 | 9PB
-  server: 3kq96cane.siwy-node.552213.xyz
+  server: 1fkg5e7pe.siwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1221,7 +1149,7 @@ proxies:
   servername: siwy-ssl.552213.xyz
 - type: vless
   name: 🇸🇮 SI-2 | 9PB
-  server: s65f39ije.siwy-node.552213.xyz
+  server: tp0xyjzze.siwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1236,14 +1164,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇸🇮 SI-3 | 9PB
-  server: 55c94xjce.siwy-node.552213.xyz
+  server: cn2tvv3re.siwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: siwy-ssl.552213.xyz
 - type: anytls
   name: 🇵🇱 PL-1 | 9PB
-  server: 3h5hoptfe.plwy-node.552213.xyz
+  server: 2tc7zv65e.plwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1252,7 +1180,7 @@ proxies:
   servername: plwy-ssl.552213.xyz
 - type: vless
   name: 🇵🇱 PL-2 | 9PB
-  server: 4d9sk7k0e.plwy-node.552213.xyz
+  server: lxcrnp65e.plwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1267,14 +1195,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇵🇱 PL-3 | 9PB
-  server: acj8ma2de.plwy-node.552213.xyz
+  server: tmjmzsp7e.plwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: plwy-ssl.552213.xyz
 - type: anytls
   name: 🇺🇦 UA-1 | 9PB
-  server: hvwx09tre.uawy-node.552213.xyz
+  server: 4wyap31ge.uawy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1283,7 +1211,7 @@ proxies:
   servername: uawy-ssl.552213.xyz
 - type: vless
   name: 🇺🇦 UA-2 | 9PB
-  server: e123nf14e.uawy-node.552213.xyz
+  server: 4k6feboie.uawy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1298,14 +1226,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇺🇦 UA-3 | 9PB
-  server: r6eaortne.uawy-node.552213.xyz
+  server: 5dl1l38le.uawy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: uawy-ssl.552213.xyz
 - type: anytls
   name: 🇳🇱 NL-1 | 9PB
-  server: 9wnwkh1ve.nlwy-node.552213.xyz
+  server: okr1lg5ce.nlwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1314,7 +1242,7 @@ proxies:
   servername: nlwy-ssl.552213.xyz
 - type: vless
   name: 🇳🇱 NL-2 | 9PB
-  server: ohi5xtbse.nlwy-node.552213.xyz
+  server: 0xkyl2use.nlwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1329,14 +1257,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇳🇱 NL-3 | 9PB
-  server: o344rke9e.nlwy-node.552213.xyz
+  server: gr861yw0e.nlwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: nlwy-ssl.552213.xyz
 - type: anytls
   name: 🇸🇪 SE-1 | 9PB
-  server: l0kp8xb6e.sewy-node.552213.xyz
+  server: tm8h0x69e.sewy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1345,7 +1273,7 @@ proxies:
   servername: sewy-ssl.552213.xyz
 - type: vless
   name: 🇸🇪 SE-2 | 9PB
-  server: e6f6jxlme.sewy-node.552213.xyz
+  server: j1zt6767e.sewy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1360,14 +1288,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇸🇪 SE-3 | 9PB
-  server: ch5cmof1e.sewy-node.552213.xyz
+  server: 61njdtqfe.sewy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: sewy-ssl.552213.xyz
 - type: anytls
   name: 🇦🇿 AZ-1 | 9PB
-  server: vlqk21gfe.azwy-node.552213.xyz
+  server: fqk1ummce.azwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1376,7 +1304,7 @@ proxies:
   servername: azwy-ssl.552213.xyz
 - type: vless
   name: 🇦🇿 AZ-2 | 9PB
-  server: cc0kulrue.azwy-node.552213.xyz
+  server: mbkvj789e.azwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1391,14 +1319,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇦🇿 AZ-3 | 9PB
-  server: q1q81w7le.azwy-node.552213.xyz
+  server: pf6aogi7e.azwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: azwy-ssl.552213.xyz
 - type: anytls
   name: 🇮🇩 ID-1 | 9PB
-  server: 2rcif6y0e.idwy-node.552213.xyz
+  server: f2768ydxe.idwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1407,7 +1335,7 @@ proxies:
   servername: idwy-ssl.552213.xyz
 - type: vless
   name: 🇮🇩 ID-2 | 9PB
-  server: wru553efe.idwy-node.552213.xyz
+  server: boskjg9de.idwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1422,14 +1350,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇮🇩 ID-3 | 9PB
-  server: stlz70dye.idwy-node.552213.xyz
+  server: gnw0iwlfe.idwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: idwy-ssl.552213.xyz
 - type: anytls
   name: 🇫🇷 FR-4 | 9PB
-  server: qvfth4hze.frwy-node.552213.xyz
+  server: 4p6vixg4e.frwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1438,7 +1366,7 @@ proxies:
   servername: frwy-ssl.552213.xyz
 - type: vless
   name: 🇫🇷 FR-5 | 9PB
-  server: kezl4ajue.frwy-node.552213.xyz
+  server: h3v8mkn6e.frwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1453,14 +1381,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇫🇷 FR-6 | 9PB
-  server: ffab2fibe.frwy-node.552213.xyz
+  server: 5mzt9r2xe.frwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: frwy-ssl.552213.xyz
 - type: anytls
   name: 🇵🇪 PE-1 | 9PB
-  server: e1bg2ff4e.pewy-node.552213.xyz
+  server: 0iqusz0ae.pewy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1469,7 +1397,7 @@ proxies:
   servername: pewy-ssl.552213.xyz
 - type: vless
   name: 🇵🇪 PE-2 | 9PB
-  server: 597s9t13e.pewy-node.552213.xyz
+  server: fioxu31ye.pewy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1484,14 +1412,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇵🇪 PE-3 | 9PB
-  server: sgebma4ye.pewy-node.552213.xyz
+  server: s7888jz2e.pewy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: pewy-ssl.552213.xyz
 - type: anytls
   name: 🇮🇶 IQ-1 | 9PB
-  server: 2zrfs1nbe.iqwy-node.552213.xyz
+  server: icwj7fsse.iqwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1500,7 +1428,7 @@ proxies:
   servername: iqwy-ssl.552213.xyz
 - type: vless
   name: 🇮🇶 IQ-2 | 9PB
-  server: 4ib5aknje.iqwy-node.552213.xyz
+  server: iaaclaj4e.iqwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1515,14 +1443,14 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇮🇶 IQ-3 | 9PB
-  server: ckft6r3ke.iqwy-node.552213.xyz
+  server: mfm7pi28e.iqwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: iqwy-ssl.552213.xyz
 - type: anytls
   name: 🇹🇷 TR-1 | 9PB
-  server: zcotv8m3e.trwy-node.552213.xyz
+  server: 6mhc11yse.trwy-node.552213.xyz
   port: 10000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1531,7 +1459,7 @@ proxies:
   servername: trwy-ssl.552213.xyz
 - type: vless
   name: 🇹🇷 TR-2 | 9PB
-  server: dva10ab4e.trwy-node.552213.xyz
+  server: gyg19v5ke.trwy-node.552213.xyz
   port: 20000
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -1546,7 +1474,7 @@ proxies:
   network: tcp
 - type: hysteria2
   name: 🇹🇷 TR-3 | 9PB
-  server: ip8cuhq7e.trwy-node.552213.xyz
+  server: iwhog53re.trwy-node.552213.xyz
   port: 30000
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
@@ -2381,59 +2309,57 @@ proxy-groups:
 - name: ⚡️ 全自动测速
   type: url-test
   proxies:
-  - 🇹🇭 TH-1 | 8EB
-  - 🇯🇵 JP-1 | 8EB
-  - 🇰🇷 KR-1 | 8EB
-  - 🇸🇬 SG-1 | 8EB
-  - 🇷🇺 RU-1 | 8EB
-  - 🇷🇺 RU-2 | 8EB
-  - 🇵🇭 PH-1 | 8EB
+  - 🇹🇼 TW-1 | 8EB
+  - 🇹🇼 TW-2 | 8EB
   - 🇺🇸 US-1 | 8EB
-  - 🇫🇷 FR-1 | 8EB
-  - 🇷🇺 RU-3 | 8EB
-  - 🇳🇱 NL-1 | 8EB
-  - 🇨🇦 CA-1 | 8EB
-  - 🇩🇪 DE-1 | 8EB
-  - 🇨🇳 CN-1 | 8EB
-  - 🇮🇳 IN-1 | 8EB
-  - 🇬🇧 GB-1 | 8EB
-  - 🇬🇧 GB-2 | 8EB
-  - 🇺🇸 US-2 | 8EB
-  - 🇺🇸 US-3 | 8EB
-  - 🇷🇺 RU-4 | 8EB
-  - 🇷🇺 RU-5 | 8EB
-  - 🇭🇰 HK-1 | 8EB
+  - 🇷🇺 RU-1 | 8EB
+  - 🇯🇵 JP-1 | 8EB
   - 🇪🇸 ES-1 | 8EB
-  - 🇮🇹 IT-1 | 8EB
-  - 🇳🇱 NL-2 | 8EB
+  - 🇬🇧 GB-1 | 8EB
   - 🇪🇸 ES-2 | 8EB
-  - 🇨🇾 CY-1 | 8EB
-  - 🇳🇱 NL-3 | 8EB
-  - 🇨🇾 CY-2 | 8EB
-  - 🇳🇱 NL-4 | 8EB
-  - 🇺🇸 US-4 | 8EB
   - 🇪🇸 ES-3 | 8EB
-  - 🇺🇸 US-5 | 8EB
-  - 🇺🇸 US-6 | 8EB
+  - 🇬🇧 GB-2 | 8EB
+  - 🇹🇼 TW-3 | 8EB
   - 🇪🇸 ES-4 | 8EB
   - 🇪🇸 ES-5 | 8EB
-  - 🇺🇸 US-7 | 8EB
-  - 🇨🇦 CA-2 | 8EB
-  - 🇺🇸 US-8 | 8EB
-  - 🇪🇸 ES-6 | 8EB
-  - 🇮🇱 IL-1 | 8EB
-  - 🇩🇪 DE-2 | 8EB
-  - 🇬🇧 GB-3 | 8EB
-  - 🇦🇪 AE-1 | 8EB
-  - 🇩🇪 DE-3 | 8EB
-  - 🇨🇦 CA-3 | 8EB
+  - 🇮🇹 IT-1 | 8EB
   - 🇮🇹 IT-2 | 8EB
+  - 🇺🇸 US-2 | 8EB
+  - 🇪🇸 ES-6 | 8EB
   - 🇪🇸 ES-7 | 8EB
-  - 🇷🇴 RO-1 | 8EB
-  - 🇯🇵 JP-2 | 8EB
-  - 🇷🇺 RU-6 | 8EB
-  - 🇳🇱 NL-5 | 8EB
-  - 🇨🇦 CA-4 | 8EB
+  - 🇮🇹 IT-3 | 8EB
+  - 🇺🇸 US-3 | 8EB
+  - 🇲🇽 MX-1 | 8EB
+  - 🇺🇸 US-4 | 8EB
+  - 🇪🇸 ES-8 | 8EB
+  - 🇺🇸 US-5 | 8EB
+  - 🇹🇭 TH-1 | 8EB
+  - 🇮🇩 ID-1 | 8EB
+  - 🇮🇹 IT-4 | 8EB
+  - 🇵🇭 PH-1 | 8EB
+  - 🇺🇸 US-6 | 8EB
+  - 🇺🇸 US-7 | 8EB
+  - 🇧🇷 BR-1 | 8EB
+  - 🇬🇧 GB-3 | 8EB
+  - 🇺🇸 US-8 | 8EB
+  - 🇲🇾 MY-1 | 8EB
+  - 🇫🇷 FR-1 | 8EB
+  - 🇳🇱 NL-1 | 8EB
+  - 🇩🇪 DE-1 | 8EB
+  - 🇳🇱 NL-2 | 8EB
+  - 🇭🇰 HK-1 | 8EB
+  - 🇹🇼 TW-4 | 8EB
+  - 🇻🇳 VN-1 | 8EB
+  - 🇹🇭 TH-2 | 8EB
+  - 🇭🇰 HK-2 | 8EB
+  - 🇭🇰 HK-3 | 8EB
+  - 🇹🇼 TW-5 | 8EB
+  - 🇭🇰 HK-4 | 8EB
+  - 🇪🇸 ES-9 | 8EB
+  - 🇪🇸 ES-10 | 8EB
+  - 🇺🇸 US-9 | 8EB
+  - 🇺🇸 US-10 | 8EB
+  - 🇫🇷 FR-2 | 8EB
   - 🇸🇬 SG-1 | 9PB
   - 🇭🇰 HK-1 | 9PB
   - 🇭🇰 HK-2 | 9PB
@@ -2592,59 +2518,57 @@ proxy-groups:
 - name: 📦 8EB
   type: select
   proxies:
-  - 🇹🇭 TH-1 | 8EB
-  - 🇯🇵 JP-1 | 8EB
-  - 🇰🇷 KR-1 | 8EB
-  - 🇸🇬 SG-1 | 8EB
-  - 🇷🇺 RU-1 | 8EB
-  - 🇷🇺 RU-2 | 8EB
-  - 🇵🇭 PH-1 | 8EB
+  - 🇹🇼 TW-1 | 8EB
+  - 🇹🇼 TW-2 | 8EB
   - 🇺🇸 US-1 | 8EB
-  - 🇫🇷 FR-1 | 8EB
-  - 🇷🇺 RU-3 | 8EB
-  - 🇳🇱 NL-1 | 8EB
-  - 🇨🇦 CA-1 | 8EB
-  - 🇩🇪 DE-1 | 8EB
-  - 🇨🇳 CN-1 | 8EB
-  - 🇮🇳 IN-1 | 8EB
-  - 🇬🇧 GB-1 | 8EB
-  - 🇬🇧 GB-2 | 8EB
-  - 🇺🇸 US-2 | 8EB
-  - 🇺🇸 US-3 | 8EB
-  - 🇷🇺 RU-4 | 8EB
-  - 🇷🇺 RU-5 | 8EB
-  - 🇭🇰 HK-1 | 8EB
+  - 🇷🇺 RU-1 | 8EB
+  - 🇯🇵 JP-1 | 8EB
   - 🇪🇸 ES-1 | 8EB
-  - 🇮🇹 IT-1 | 8EB
-  - 🇳🇱 NL-2 | 8EB
+  - 🇬🇧 GB-1 | 8EB
   - 🇪🇸 ES-2 | 8EB
-  - 🇨🇾 CY-1 | 8EB
-  - 🇳🇱 NL-3 | 8EB
-  - 🇨🇾 CY-2 | 8EB
-  - 🇳🇱 NL-4 | 8EB
-  - 🇺🇸 US-4 | 8EB
   - 🇪🇸 ES-3 | 8EB
-  - 🇺🇸 US-5 | 8EB
-  - 🇺🇸 US-6 | 8EB
+  - 🇬🇧 GB-2 | 8EB
+  - 🇹🇼 TW-3 | 8EB
   - 🇪🇸 ES-4 | 8EB
   - 🇪🇸 ES-5 | 8EB
-  - 🇺🇸 US-7 | 8EB
-  - 🇨🇦 CA-2 | 8EB
-  - 🇺🇸 US-8 | 8EB
-  - 🇪🇸 ES-6 | 8EB
-  - 🇮🇱 IL-1 | 8EB
-  - 🇩🇪 DE-2 | 8EB
-  - 🇬🇧 GB-3 | 8EB
-  - 🇦🇪 AE-1 | 8EB
-  - 🇩🇪 DE-3 | 8EB
-  - 🇨🇦 CA-3 | 8EB
+  - 🇮🇹 IT-1 | 8EB
   - 🇮🇹 IT-2 | 8EB
+  - 🇺🇸 US-2 | 8EB
+  - 🇪🇸 ES-6 | 8EB
   - 🇪🇸 ES-7 | 8EB
-  - 🇷🇴 RO-1 | 8EB
-  - 🇯🇵 JP-2 | 8EB
-  - 🇷🇺 RU-6 | 8EB
-  - 🇳🇱 NL-5 | 8EB
-  - 🇨🇦 CA-4 | 8EB
+  - 🇮🇹 IT-3 | 8EB
+  - 🇺🇸 US-3 | 8EB
+  - 🇲🇽 MX-1 | 8EB
+  - 🇺🇸 US-4 | 8EB
+  - 🇪🇸 ES-8 | 8EB
+  - 🇺🇸 US-5 | 8EB
+  - 🇹🇭 TH-1 | 8EB
+  - 🇮🇩 ID-1 | 8EB
+  - 🇮🇹 IT-4 | 8EB
+  - 🇵🇭 PH-1 | 8EB
+  - 🇺🇸 US-6 | 8EB
+  - 🇺🇸 US-7 | 8EB
+  - 🇧🇷 BR-1 | 8EB
+  - 🇬🇧 GB-3 | 8EB
+  - 🇺🇸 US-8 | 8EB
+  - 🇲🇾 MY-1 | 8EB
+  - 🇫🇷 FR-1 | 8EB
+  - 🇳🇱 NL-1 | 8EB
+  - 🇩🇪 DE-1 | 8EB
+  - 🇳🇱 NL-2 | 8EB
+  - 🇭🇰 HK-1 | 8EB
+  - 🇹🇼 TW-4 | 8EB
+  - 🇻🇳 VN-1 | 8EB
+  - 🇹🇭 TH-2 | 8EB
+  - 🇭🇰 HK-2 | 8EB
+  - 🇭🇰 HK-3 | 8EB
+  - 🇹🇼 TW-5 | 8EB
+  - 🇭🇰 HK-4 | 8EB
+  - 🇪🇸 ES-9 | 8EB
+  - 🇪🇸 ES-10 | 8EB
+  - 🇺🇸 US-9 | 8EB
+  - 🇺🇸 US-10 | 8EB
+  - 🇫🇷 FR-2 | 8EB
 - name: 📦 9PB
   type: select
   proxies:
@@ -2777,7 +2701,7 @@ proxy-groups:
   proxies:
   - 🇷🇺 RU-1 | Mix
   - 🇺🇸 US-1 | Mix
-  - 🇳🇱 NL-2 | 8EB
+  - 🇪🇸 ES-2 | 8EB
   - 🇸🇬 SG-1 | Mix
   - 🇺🇸 US-2 | Mix
   - 🇺🇸 US-3 | Mix
@@ -2792,24 +2716,24 @@ proxy-groups:
   - 🇺🇸 US-8 | Mix
   - 🇷🇺 RU-2 | Mix
   - 🇧🇾 BY-1 | Mix
-  - 🇪🇸 ES-1 | 8EB
+  - 🇪🇸 ES-7 | 8EB
   - 🇺🇸 US-9 | Mix
   - 🇬🇷 GR-1 | Mix
   - 🇩🇪 DE-1 | Mix
-  - 🇪🇸 ES-7 | 8EB
-  - 🇪🇸 ES-2 | 8EB
+  - 🇪🇸 ES-4 | 8EB
+  - 🇪🇸 ES-1 | 8EB
   - 🇫🇷 FR-1 | Mix
   - 🇷🇺 RU-3 | Mix
   - 🇮🇱 IL-1 | Mix
   - 🇷🇺 RU-4 | Mix
-  - 🇺🇸 US-4 | 8EB
+  - 🇪🇸 ES-8 | 8EB
   - 🇪🇸 ES-5 | 8EB
-  - 🇪🇸 ES-4 | 8EB
+  - 🇪🇸 ES-6 | 8EB
   - 🇪🇸 ES-3 | 8EB
   - 🇷🇺 RU-5 | Mix
-  - 🇨🇦 CA-4 | 8EB
+  - 🇪🇸 ES-10 | 8EB
   - 🇩🇪 DE-2 | Mix
-  - 🇨🇾 CY-2 | 8EB
+  - 🇪🇸 ES-9 | 8EB
   - 🇺🇸 US-10 | Mix
   - 🇮🇱 IL-2 | Mix
   - 🇸🇪 SE-1 | Mix
