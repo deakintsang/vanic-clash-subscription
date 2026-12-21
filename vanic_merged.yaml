@@ -1,6 +1,6 @@
 # 合并 Vanic24/VPN 订阅（含 MIX）
 # 源: 8EB, 9PB, Lifetime, Sub3, Filter, MIX
-# 生成时间: 2026-12-21 05:31:46
+# 生成时间: 2026-12-21 15:06:09
 # 节点: 739 (去重前 752)  策略组: 8
 port: 7890
 socks-port: 7891
@@ -1315,7 +1315,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
 - type: vless
-  name: 🇺🇸 US-1 | 9PB
+  name: 🇺🇳 UN-1 | 9PB
   server: t00c50kme.cloudflare.182682.xyz
   port: 443
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1331,7 +1331,7 @@ proxies:
       Host: co-20f7cc-us.364732.xyz
   ech: cloudflare-ech.com+https://doh.pub/dns-query
 - type: vless
-  name: 🇺🇸 US-2 | 9PB
+  name: 🇺🇸 US-1 | 9PB
   server: 0f8n3b4de.cloudflare.182682.xyz
   port: 443
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1549,7 +1549,7 @@ proxies:
   udp: true
   servername: sg-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-3 | 9PB
+  name: 🇺🇸 US-2 | 9PB
   server: gdbez40me.szf-1ebtukit4v5o-node.552213.xyz
   port: 3104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1558,7 +1558,7 @@ proxies:
   client-fingerprint: chrome
   servername: usp-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-4 | 9PB
+  name: 🇺🇸 US-3 | 9PB
   server: si4trjmbe.szf-1ebtukit4v5o-node.552213.xyz
   port: 3104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1567,7 +1567,7 @@ proxies:
   client-fingerprint: chrome
   servername: usp-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-5 | 9PB
+  name: 🇺🇸 US-4 | 9PB
   server: 4ef9mlmpe.szf-1ebtukit4v5o-node.552213.xyz
   port: 3104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1576,7 +1576,7 @@ proxies:
   client-fingerprint: chrome
   servername: usp-ssl.552213.xyz
 - type: vless
-  name: 🇺🇸 US-6 | 9PB
+  name: 🇺🇸 US-5 | 9PB
   server: y79jphnae.szf-1ebtukit4v5o-node.552213.xyz
   port: 3105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1591,7 +1591,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-7 | 9PB
+  name: 🇺🇸 US-6 | 9PB
   server: ib0gkepme.szf-1ebtukit4v5o-node.552213.xyz
   port: 3105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1606,7 +1606,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-8 | 9PB
+  name: 🇺🇸 US-7 | 9PB
   server: c41e1tole.szf-1ebtukit4v5o-node.552213.xyz
   port: 3105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1621,21 +1621,21 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: hysteria2
-  name: 🇺🇸 US-9 | 9PB
+  name: 🇺🇸 US-8 | 9PB
   server: qql808lte.szf-1ebtukit4v5o-node.552213.xyz
   port: 3106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usp-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-10 | 9PB
+  name: 🇺🇸 US-9 | 9PB
   server: a3pdaemge.szf-1ebtukit4v5o-node.552213.xyz
   port: 3106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usp-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-11 | 9PB
+  name: 🇺🇸 US-10 | 9PB
   server: o2306ibye.szf-1ebtukit4v5o-node.552213.xyz
   port: 3106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2107,7 +2107,7 @@ proxies:
   udp: true
   servername: pl-house-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-12 | 9PB
+  name: 🇺🇸 US-11 | 9PB
   server: lbhsk74ee.szf-1ebtukit4v5o-node.552213.xyz
   port: 10104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2116,7 +2116,7 @@ proxies:
   client-fingerprint: chrome
   servername: usc-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-13 | 9PB
+  name: 🇺🇸 US-12 | 9PB
   server: hqinae4ee.szf-1ebtukit4v5o-node.552213.xyz
   port: 10104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2125,7 +2125,7 @@ proxies:
   client-fingerprint: chrome
   servername: usc-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-14 | 9PB
+  name: 🇺🇸 US-13 | 9PB
   server: 76j8srpje.szf-1ebtukit4v5o-node.552213.xyz
   port: 10104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2134,7 +2134,7 @@ proxies:
   client-fingerprint: chrome
   servername: usc-ssl.552213.xyz
 - type: vless
-  name: 🇺🇸 US-15 | 9PB
+  name: 🇺🇸 US-14 | 9PB
   server: whfnd6vre.szf-1ebtukit4v5o-node.552213.xyz
   port: 10105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2149,7 +2149,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-16 | 9PB
+  name: 🇺🇸 US-15 | 9PB
   server: r9g4vj23e.szf-1ebtukit4v5o-node.552213.xyz
   port: 10105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2164,7 +2164,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-17 | 9PB
+  name: 🇺🇸 US-16 | 9PB
   server: 70hdi71te.szf-1ebtukit4v5o-node.552213.xyz
   port: 10105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2179,21 +2179,21 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: hysteria2
-  name: 🇺🇸 US-18 | 9PB
+  name: 🇺🇸 US-17 | 9PB
   server: ubs6nofve.szf-1ebtukit4v5o-node.552213.xyz
   port: 10106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usc-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-19 | 9PB
+  name: 🇺🇸 US-18 | 9PB
   server: xsxg15cse.szf-1ebtukit4v5o-node.552213.xyz
   port: 10106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usc-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-20 | 9PB
+  name: 🇺🇸 US-19 | 9PB
   server: x5s6qvive.szf-1ebtukit4v5o-node.552213.xyz
   port: 10106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -8187,8 +8187,8 @@ proxy-groups:
   - 🇨🇦 CA-6 | 8EB
   - 🇨🇦 CA-7 | 8EB
   - 🇨🇦 CA-8 | 8EB
+  - 🇺🇳 UN-1 | 9PB
   - 🇺🇸 US-1 | 9PB
-  - 🇺🇸 US-2 | 9PB
   - 🇨🇦 CA-1 | 9PB
   - 🇭🇰 HK-1 | 9PB
   - 🇭🇰 HK-2 | 9PB
@@ -8208,6 +8208,7 @@ proxy-groups:
   - 🇸🇬 SG-7 | 9PB
   - 🇸🇬 SG-8 | 9PB
   - 🇸🇬 SG-9 | 9PB
+  - 🇺🇸 US-2 | 9PB
   - 🇺🇸 US-3 | 9PB
   - 🇺🇸 US-4 | 9PB
   - 🇺🇸 US-5 | 9PB
@@ -8216,7 +8217,6 @@ proxy-groups:
   - 🇺🇸 US-8 | 9PB
   - 🇺🇸 US-9 | 9PB
   - 🇺🇸 US-10 | 9PB
-  - 🇺🇸 US-11 | 9PB
   - 🇩🇪 DE-1 | 9PB
   - 🇩🇪 DE-2 | 9PB
   - 🇩🇪 DE-3 | 9PB
@@ -8262,6 +8262,7 @@ proxy-groups:
   - 🇵🇱 PL-7 | 9PB
   - 🇵🇱 PL-8 | 9PB
   - 🇵🇱 PL-9 | 9PB
+  - 🇺🇸 US-11 | 9PB
   - 🇺🇸 US-12 | 9PB
   - 🇺🇸 US-13 | 9PB
   - 🇺🇸 US-14 | 9PB
@@ -8270,7 +8271,6 @@ proxy-groups:
   - 🇺🇸 US-17 | 9PB
   - 🇺🇸 US-18 | 9PB
   - 🇺🇸 US-19 | 9PB
-  - 🇺🇸 US-20 | 9PB
   - 🇫🇷 FR-1 | 9PB
   - 🇫🇷 FR-2 | 9PB
   - 🇫🇷 FR-3 | 9PB
@@ -8935,8 +8935,8 @@ proxy-groups:
 - name: 📦 9PB
   type: select
   proxies:
+  - 🇺🇳 UN-1 | 9PB
   - 🇺🇸 US-1 | 9PB
-  - 🇺🇸 US-2 | 9PB
   - 🇨🇦 CA-1 | 9PB
   - 🇭🇰 HK-1 | 9PB
   - 🇭🇰 HK-2 | 9PB
@@ -8956,6 +8956,7 @@ proxy-groups:
   - 🇸🇬 SG-7 | 9PB
   - 🇸🇬 SG-8 | 9PB
   - 🇸🇬 SG-9 | 9PB
+  - 🇺🇸 US-2 | 9PB
   - 🇺🇸 US-3 | 9PB
   - 🇺🇸 US-4 | 9PB
   - 🇺🇸 US-5 | 9PB
@@ -8964,7 +8965,6 @@ proxy-groups:
   - 🇺🇸 US-8 | 9PB
   - 🇺🇸 US-9 | 9PB
   - 🇺🇸 US-10 | 9PB
-  - 🇺🇸 US-11 | 9PB
   - 🇩🇪 DE-1 | 9PB
   - 🇩🇪 DE-2 | 9PB
   - 🇩🇪 DE-3 | 9PB
@@ -9010,6 +9010,7 @@ proxy-groups:
   - 🇵🇱 PL-7 | 9PB
   - 🇵🇱 PL-8 | 9PB
   - 🇵🇱 PL-9 | 9PB
+  - 🇺🇸 US-11 | 9PB
   - 🇺🇸 US-12 | 9PB
   - 🇺🇸 US-13 | 9PB
   - 🇺🇸 US-14 | 9PB
@@ -9018,7 +9019,6 @@ proxy-groups:
   - 🇺🇸 US-17 | 9PB
   - 🇺🇸 US-18 | 9PB
   - 🇺🇸 US-19 | 9PB
-  - 🇺🇸 US-20 | 9PB
   - 🇫🇷 FR-1 | 9PB
   - 🇫🇷 FR-2 | 9PB
   - 🇫🇷 FR-3 | 9PB
