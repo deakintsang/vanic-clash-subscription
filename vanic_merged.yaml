@@ -1,7 +1,7 @@
 # 合并 Vanic24/VPN 订阅（含 MIX）
 # 源: 8EB, 9PB, Lifetime, Sub3, Filter, MIX
-# 生成时间: 2026-12-21 15:06:09
-# 节点: 739 (去重前 752)  策略组: 8
+# 生成时间: 2026-12-22 00:29:59
+# 节点: 508 (去重前 519)  策略组: 8
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -10,78 +10,147 @@ log-level: warning
 ipv6: true
 external-controller: 127.0.0.1:9090
 proxies:
-- type: vmess
-  name: 🇺🇸 US-1 | 8EB
-  server: 173.232.182.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: anytls
-  name: 🇺🇸 US-2 | 8EB
-  server: taiji.lol
-  port: 27456
-  password: f96cbf56-d2fa-4524-b51b-9fe3685ad319
-  udp: true
-  skip-cert-verify: true
-  servername: 127.0.0.1
-- type: vmess
-  name: 🇺🇸 US-3 | 8EB
-  server: 173.232.182.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇺🇸 US-4 | 8EB
-  server: 176.126.194.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - type: vless
-  name: 🇺🇸 US-5 | 8EB
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇭🇰 HK-1 | 8EB
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
   udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇸🇪 SE-1 | 8EB
-  server: 151.247.88.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /adac6223
+- type: socks5
+  name: 🇬🇧 GB-1 | 8EB
+  server: 47.242.19.215
+  port: 8899
+  username: YWRtaW46YWRtaW4
+- type: socks5
+  name: 🇹🇭 TH-1 | 8EB
+  server: 131.143.142.68
+  port: 62000
+  username: OTFYNnpFcDc6NGJuREVMeHE
+- type: socks5
+  name: 🇰🇷 KR-1 | 8EB
+  server: 183.106.215.208
+  port: 1080
+  username: Og
 - type: vless
   name: 🇳🇱 NL-1 | 8EB
+  server: 192.109.228.186
+  port: 443
+  uuid: 2b5bf9f2-ae29-4318-9804-f55db89cd190
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: 0djg7z.cibqc.opsway.qzz.io
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: c8PZeOLs7be9mJ38BBj6ZY2WvhwtXL7EI3-9KoDaAEQ
+    short-id: 72d0afb520d3ce12
+  network: tcp
+- type: anytls
+  name: 🇹🇼 TW-1 | 8EB
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  skip-cert-verify: true
+  servername: docs.microsoft.com
+- type: vmess
+  name: 🇺🇸 US-1 | 8EB
+  server: US032019.ssgreen.org
+  port: 443
+  uuid: ca73372a-28f2-4675-83c4-42029b32f5be
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: socks5
+  name: 🇫🇷 FR-1 | 8EB
+  server: 144.56.22.78
+  port: 42000
+  username: TDh3UDNrUXg6Wm41bVI3dkE
+- type: vmess
+  name: 🇺🇸 US-2 | 8EB
+  server: US122208.ssgreen.org
+  port: 443
+  uuid: ba2a828a-2444-4b21-a064-3217797ed89d
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: socks5
+  name: 🇹🇭 TH-2 | 8EB
+  server: 109.66.136.194
+  port: 62000
+  username: cjNaelA4V1c6emRuaXZCYUk
+- type: vmess
+  name: 🇺🇸 US-3 | 8EB
+  server: US032010.westmgreen.com
+  port: 443
+  uuid: 5ee33ee2-4a0b-4f40-ba85-70495da3f8ef
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: vmess
+  name: 🇺🇸 US-4 | 8EB
+  server: US122205.ssgreen.org
+  port: 443
+  uuid: d88bca2c-f026-4394-bc04-cf2745d37952
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: vmess
+  name: 🇺🇸 US-5 | 8EB
+  server: US032023.ssgreen.org
+  port: 443
+  uuid: f7d5700c-348f-42f3-9b3a-4a8ad156fd2d
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: socks5
+  name: 🇹🇭 TH-3 | 8EB
+  server: 109.66.135.179
+  port: 62000
+  username: QktFNnVpY3Q6aVBDZndPdXc
+- type: vmess
+  name: 🇺🇸 US-6 | 8EB
+  server: US032024.ssgreen.org
+  port: 443
+  uuid: 124b31ea-42e6-44cd-9f8a-460c1c681a18
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: socks5
+  name: 🇵🇭 PH-1 | 8EB
+  server: 103.18.230.167
+  port: 42000
+  username: dXBudGk0bHo6MWl2cmVsNXU
+- type: vless
+  name: 🇳🇱 NL-2 | 8EB
   server: 5d0319t.nl7.h1clayd.click
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -94,8 +163,42 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   network: tcp
+- type: socks5
+  name: 🇵🇭 PH-2 | 8EB
+  server: 103.18.230.166
+  port: 42000
+  username: dW0zdjh6a2w6anBtcXNjdGM
+- type: socks5
+  name: 🇹🇭 TH-4 | 8EB
+  server: 104.234.70.121
+  port: 42000
+  username: cm50Mkw0WE86S1Q1aGlVOG8
+- type: ss
+  name: 🇩🇪 DE-1 | 8EB
+  server: 18.175.134.222
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- type: vmess
+  name: 🇺🇸 US-7 | 8EB
+  server: US032020.ssgreen.org
+  port: 443
+  uuid: 76ab3437-9ea1-4504-8216-0b20b50d5d65
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: socks5
+  name: 🇹🇭 TH-5 | 8EB
+  server: 109.66.136.242
+  port: 62000
+  username: cjNaelA4V1c6emRuaXZCYUk
 - type: vless
-  name: 🇳🇱 NL-2 | 8EB
+  name: 🇳🇱 NL-3 | 8EB
   server: 15b171g.nl7.h1clayd.click
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -103,7 +206,46 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: edge
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  serviceName: 5b79e8a94241
+  mode: gun
+- type: socks5
+  name: 🇸🇬 SG-1 | 8EB
+  server: 66.80.2.252
+  port: 62000
+  username: dXNlcmViN2Q6YzBhMzRh
+- type: vmess
+  name: 🇸🇪 SE-1 | 8EB
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: socks5
+  name: 🇮🇩 ID-1 | 8EB
+  server: 202.155.99.180
+  port: 62000
+  username: Z2ViSFRMRjY6QVBKN1JtWTk
+- type: vless
+  name: 🇮🇱 IL-1 | 8EB
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: chrome
   reality-opts:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
@@ -113,7 +255,7 @@ proxies:
   serviceName: 5b79e8a94241
   mode: gun
 - type: vless
-  name: 🇳🇱 NL-3 | 8EB
+  name: 🇳🇱 NL-4 | 8EB
   server: 5d0319t.nl7.h1clayd.click
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -125,673 +267,6 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-  network: tcp
-- type: vless
-  name: 🇩🇪 DE-1 | 8EB
-  server: 82.153.62.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇩🇪 DE-2 | 8EB
-  server: 82.153.62.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇩🇪 DE-3 | 8EB
-  server: 82.153.62.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇩🇪 DE-4 | 8EB
-  server: 82.153.62.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇩🇪 DE-5 | 8EB
-  server: 82.153.62.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇩🇪 DE-6 | 8EB
-  server: 82.153.62.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇩🇪 DE-7 | 8EB
-  server: 82.153.62.188
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇩🇪 DE-8 | 8EB
-  server: 82.153.62.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇩🇪 DE-9 | 8EB
-  server: 82.153.62.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇩🇪 DE-10 | 8EB
-  server: 82.153.62.152
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇩🇪 DE-11 | 8EB
-  server: 82.153.62.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇩🇪 DE-12 | 8EB
-  server: 82.153.62.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇩🇪 DE-13 | 8EB
-  server: 82.153.62.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇩🇪 DE-14 | 8EB
-  server: 173.232.182.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇨🇭 CH-1 | 8EB
-  server: 82.153.233.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇨🇭 CH-2 | 8EB
-  server: 82.153.233.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇧🇪 BE-1 | 8EB
-  server: 188.191.111.37
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: ss
-  name: 🇺🇸 US-6 | 8EB
-  server: 202.50.253.18
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇺🇸 US-7 | 8EB
-  server: 40.27.216.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-8 | 8EB
-  server: 173.232.182.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: ss
-  name: 🇺🇸 US-9 | 8EB
-  server: 40.27.216.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇺🇸 US-10 | 8EB
-  server: 40.27.216.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-11 | 8EB
-  server: 64.204.147.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇺🇸 US-12 | 8EB
-  server: 173.232.182.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-13 | 8EB
-  server: 40.27.216.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-14 | 8EB
-  server: 173.232.182.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-15 | 8EB
-  server: 173.232.182.97
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-16 | 8EB
-  server: 173.232.182.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-17 | 8EB
-  server: 40.27.216.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇺🇸 US-18 | 8EB
-  server: 173.232.182.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-19 | 8EB
-  server: 173.232.182.152
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇺🇸 US-20 | 8EB
-  server: 173.232.182.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-21 | 8EB
-  server: 173.232.182.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-22 | 8EB
-  server: 173.232.182.169
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-23 | 8EB
-  server: 173.232.182.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇺🇸 US-24 | 8EB
-  server: 173.232.182.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇺🇸 US-25 | 8EB
-  server: 76.9.109.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇺🇸 US-26 | 8EB
-  server: 173.232.182.151
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-27 | 8EB
-  server: 173.232.182.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-28 | 8EB
-  server: 82.153.62.187
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇺🇸 US-29 | 8EB
-  server: 173.232.182.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-30 | 8EB
-  server: 173.232.182.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇺🇸 US-31 | 8EB
-  server: 151.247.88.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇺🇸 US-32 | 8EB
-  server: 188.191.111.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇺🇸 US-33 | 8EB
-  server: 158.173.4.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇺🇸 US-34 | 8EB
-  server: 62.169.132.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇺🇸 US-35 | 8EB
-  server: 188.191.111.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇸🇬 SG-1 | 8EB
-  server: 104.21.33.59
-  port: 443
-  uuid: 433740ea-3d53-43bf-8887-a90af78ae753
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560
-    headers:
-      Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-  alpn:
-  - http/1.1
-- type: socks5
-  name: 🇸🇬 SG-2 | 8EB
-  server: 102.129.139.224
-  port: 42000
-  username: NnltRmhMZ0I6d0pFRGRyMDg
-- type: ss
-  name: 🇸🇪 SE-2 | 8EB
-  server: 151.247.88.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇸🇪 SE-3 | 8EB
-  server: 151.247.88.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: socks5
-  name: 🇵🇭 PH-1 | 8EB
-  server: 103.18.230.167
-  port: 42000
-  username: dXBudGk0bHo6MWl2cmVsNXU
-- type: vless
-  name: 🇳🇱 NL-4 | 8EB
-  server: 151.242.31.178
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   network: tcp
 - type: vless
   name: 🇳🇱 NL-5 | 8EB
@@ -811,420 +286,44 @@ proxies:
     grpc-service-name: 5b79e8a94241
   serviceName: 5b79e8a94241
   mode: gun
-- type: socks5
-  name: 🇲🇽 MX-1 | 8EB
-  server: 144.225.47.82
-  port: 42000
-  username: VGVrMng2YXY6REp5MVQwZHQ
-- type: vmess
-  name: 🇬🇧 GB-1 | 8EB
-  server: 173.232.182.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- type: vless
+  name: 🇺🇸 US-8 | 8EB
+  server: 104.26.14.111
+  port: 8443
+  uuid: 75689fde-9424-4005-aece-5718bb202b8a
   udp: true
   tls: true
-  servername: xmfhlpy.com
+  skip-cert-verify: false
+  servername: lfk45ky1.zibayeman.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: lfk45ky1.zibayeman.com
+- type: socks5
+  name: 🇮🇩 ID-2 | 8EB
+  server: 202.155.99.119
+  port: 62000
+  username: Z2ViSFRMRjY6QVBKN1JtWTk
 - type: vless
-  name: 🇬🇧 GB-2 | 8EB
-  server: 176.126.194.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇪🇪 EE-1 | 8EB
+  server: 652d3et.ee5.h1clayd.shop
+  port: 443
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
   udp: true
   flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: false
-  servername: cloudflare.com
+  servername: 652d3et.ee5.h1clayd.shop
   client-fingerprint: firefox
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
+    short-id: 4d74686c4207cc92
   network: tcp
-- type: ss
-  name: 🇬🇧 GB-3 | 8EB
-  server: 93.177.115.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇬🇧 GB-4 | 8EB
-  server: 82.153.62.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇬🇧 GB-5 | 8EB
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇬🇧 GB-6 | 8EB
-  server: 176.126.194.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇬🇧 GB-7 | 8EB
-  server: 185.122.130.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇬🇧 GB-8 | 8EB
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇬🇧 GB-9 | 8EB
-  server: 176.126.194.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇪🇸 ES-1 | 8EB
-  server: 93.177.115.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇪🇸 ES-2 | 8EB
-  server: 93.177.115.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇪🇸 ES-3 | 8EB
-  server: 173.232.182.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇪🇸 ES-4 | 8EB
-  server: 202.50.253.54
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇪🇸 ES-5 | 8EB
-  server: 76.9.109.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇪🇸 ES-6 | 8EB
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇪🇸 ES-7 | 8EB
-  server: 185.122.130.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇪🇸 ES-8 | 8EB
-  server: 176.126.194.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇪🇸 ES-9 | 8EB
-  server: 176.126.194.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇪🇸 ES-10 | 8EB
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇪🇸 ES-11 | 8EB
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇩🇪 DE-15 | 8EB
-  server: 151.242.31.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇩🇪 DE-16 | 8EB
-  server: 82.153.62.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇩🇪 DE-17 | 8EB
-  server: 64.204.147.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇩🇪 DE-18 | 8EB
-  server: 82.153.62.134
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: ss
-  name: 🇩🇪 DE-19 | 8EB
-  server: 64.204.147.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇩🇪 DE-20 | 8EB
-  server: 173.232.182.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇩🇪 DE-21 | 8EB
-  server: 82.153.62.188
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vmess
-  name: 🇩🇪 DE-22 | 8EB
-  server: 82.153.62.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇩🇪 DE-23 | 8EB
-  server: 82.153.62.136
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇩🇪 DE-24 | 8EB
-  server: 202.50.253.9
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇩🇪 DE-25 | 8EB
-  server: 151.242.31.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇩🇪 DE-26 | 8EB
-  server: 82.153.62.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇩🇪 DE-27 | 8EB
-  server: 64.204.147.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇨🇭 CH-3 | 8EB
-  server: 176.126.194.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇨🇭 CH-4 | 8EB
-  server: 82.153.233.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  name: 🇨🇭 CH-5 | 8EB
-  server: 82.153.233.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇨🇭 CH-6 | 8EB
-  server: 82.153.62.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇨🇭 CH-7 | 8EB
-  server: 82.153.233.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: ss
-  name: 🇨🇭 CH-8 | 8EB
-  server: 82.153.233.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: vless
   name: 🇨🇦 CA-1 | 8EB
-  server: 178.93.212.97
+  server: 178.93.212.133
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1232,14 +331,14 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   network: tcp
 - type: vmess
-  name: 🇨🇦 CA-2 | 8EB
-  server: 151.242.31.150
+  name: 🇺🇸 US-9 | 8EB
+  server: 173.232.182.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1249,30 +348,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
 - type: vmess
-  name: 🇨🇦 CA-3 | 8EB
-  server: 82.153.62.133
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇨🇦 CA-4 | 8EB
-  server: 176.126.194.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇨🇦 CA-5 | 8EB
-  server: 76.9.109.26
+  name: 🇧🇪 BE-1 | 8EB
+  server: 82.152.192.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1282,9 +359,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
 - type: vmess
-  name: 🇨🇦 CA-6 | 8EB
-  server: 82.153.233.60
-  port: 11371
+  name: 🇺🇸 US-10 | 8EB
+  server: US032022.ssgreen.org
+  port: 443
+  uuid: 8cc7e2cf-34d9-424f-8f6f-9dbf55519134
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: vmess
+  name: 🇩🇪 DE-2 | 8EB
+  server: 64.204.147.197
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1292,10 +381,34 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: socks5
+  name: 🇹🇭 TH-6 | 8EB
+  server: 151.246.108.20
+  port: 42000
+  username: aDg3NTI3ako6ZkFnRTJqcUs
+- type: vless
+  name: 🇺🇸 US-11 | 8EB
+  server: user.samesung.tr
+  port: 8080
+  uuid: faa08775-2a08-4631-8de5-a3f510275c4d
+  udp: true
+  network: tcp
+- type: socks5
+  name: 🇹🇭 TH-7 | 8EB
+  server: 109.66.136.234
+  port: 62000
+  username: cjNaelA4V1c6emRuaXZCYUk
+- type: ss
+  name: 🇩🇪 DE-3 | 8EB
+  server: 151.242.31.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: vmess
-  name: 🇨🇦 CA-7 | 8EB
-  server: 178.93.212.60
-  port: 11371
+  name: 🇺🇸 US-12 | 8EB
+  server: 158.173.6.208
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1303,9 +416,180 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: socks5
+  name: 🇸🇬 SG-2 | 8EB
+  server: 102.129.139.224
+  port: 42000
+  username: NnltRmhMZ0I6d0pFRGRyMDg
+- type: vless
+  name: 🇷🇺 RU-1 | 8EB
+  server: 9ac4c071.msk4.silvermoss.top
+  port: 443
+  uuid: 93ebf3f5-fb2b-4b02-9d09-c1e74fd3595d
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: 9ac4c071.msk4.silvermoss.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DuMJ_cgIZvbv-CU7LQY-BmT5beV72A0d6LZ22UhKxxw
+    short-id: 73ab552cac9140e2
+  network: tcp
+- type: socks5
+  name: 🇻🇳 VN-1 | 8EB
+  server: 221.133.22.51
+  port: 62000
+  username: S1VzNHhSWGQ6NDgwdzBZeTQ
+- type: socks5
+  name: 🇹🇭 TH-8 | 8EB
+  server: 103.13.213.185
+  port: 42000
+  username: dXNlcmNkN2I6N2IyOTU4
+- type: socks5
+  name: 🇮🇩 ID-3 | 8EB
+  server: 202.155.99.222
+  port: 62000
+  username: Z2ViSFRMRjY6QVBKN1JtWTk
+- type: vless
+  name: 🇩🇪 DE-4 | 8EB
+  server: 170.62.194.102
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: anytype.io
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-13 | 8EB
+  server: 172.67.67.89
+  port: 8443
+  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: lfk45ky1.zibayeman.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: lfk45ky1.zibayeman.com
+- type: vless
+  name: 🇳🇱 NL-6 | 8EB
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  serviceName: 5b79e8a94241
+  mode: gun
+- type: vless
+  name: 🇩🇪 DE-5 | 8EB
+  server: 170.62.194.101
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: anytype.io
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  network: tcp
+- type: socks5
+  name: 🇯🇵 JP-1 | 8EB
+  server: 103.248.150.66
+  port: 42000
+  username: cGFaRk4zSkE6RUdKRHk1S2c
 - type: vmess
-  name: 🇨🇦 CA-8 | 8EB
-  server: 173.232.182.15
+  name: 🇺🇸 US-14 | 8EB
+  server: US032024.ssgreen.org
+  port: 443
+  uuid: 124b31ea-42e6-44cd-9f8a-460c1c681a18
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+    headers:
+      Host: US032024.ssgreen.org
+  servername: US032024.ssgreen.org
+- type: vmess
+  name: 🇺🇸 US-15 | 8EB
+  server: US032021.ssgreen.org
+  port: 443
+  uuid: 6e6e47c4-f029-47d4-b01c-f0e097a5e362
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: vless
+  name: 🇨🇦 CA-2 | 8EB
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: 76574ct.nl8.h1clayd.click
+  client-fingerprint: random
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+  network: tcp
+- type: vmess
+  name: 🇯🇵 JP-2 | 8EB
+  server: JP032009.ssgreen.org
+  port: 443
+  uuid: 15ff97bb-1246-49af-b6e9-0ca046dc8dc9
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  tls: true
+  ws-opts:
+    path: /wes
+- type: anytls
+  name: 🇵🇱 PL-1 | 8EB
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  servername: docs.microsoft.com
+- type: anytls
+  name: 🇭🇰 HK-2 | 8EB
+  server: 56481.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  skip-cert-verify: true
+- type: vmess
+  name: 🇩🇪 DE-6 | 8EB
+  server: 82.153.62.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1313,9 +597,58 @@ proxies:
   network: tcp
   udp: true
   tls: true
+  client-fingerprint: chrome
   servername: xmfhlpy.com
 - type: vless
-  name: 🇺🇳 UN-1 | 9PB
+  name: 🇳🇱 NL-7 | 8EB
+  server: 138.16.185.27
+  port: 443
+  uuid: Fluffy_VPN-31IiMnqX
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: ya.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+  network: tcp
+- type: socks5
+  name: 🇲🇽 MX-1 | 8EB
+  server: 144.225.47.106
+  port: 42000
+  username: REp5MVQwZHQ6c1puRDhHVHo
+- type: vless
+  name: 🇩🇪 DE-7 | 8EB
+  server: 170.62.194.101
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: anytype.io
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  network: tcp
+- type: vless
+  name: 🇷🇺 RU-2 | 8EB
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-1 | 9PB
   server: t00c50kme.cloudflare.182682.xyz
   port: 443
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1331,7 +664,7 @@ proxies:
       Host: co-20f7cc-us.364732.xyz
   ech: cloudflare-ech.com+https://doh.pub/dns-query
 - type: vless
-  name: 🇺🇸 US-1 | 9PB
+  name: 🇺🇸 US-2 | 9PB
   server: 0f8n3b4de.cloudflare.182682.xyz
   port: 443
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1549,7 +882,7 @@ proxies:
   udp: true
   servername: sg-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-2 | 9PB
+  name: 🇺🇸 US-3 | 9PB
   server: gdbez40me.szf-1ebtukit4v5o-node.552213.xyz
   port: 3104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1558,7 +891,7 @@ proxies:
   client-fingerprint: chrome
   servername: usp-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-3 | 9PB
+  name: 🇺🇸 US-4 | 9PB
   server: si4trjmbe.szf-1ebtukit4v5o-node.552213.xyz
   port: 3104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1567,7 +900,7 @@ proxies:
   client-fingerprint: chrome
   servername: usp-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-4 | 9PB
+  name: 🇺🇸 US-5 | 9PB
   server: 4ef9mlmpe.szf-1ebtukit4v5o-node.552213.xyz
   port: 3104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1576,7 +909,7 @@ proxies:
   client-fingerprint: chrome
   servername: usp-ssl.552213.xyz
 - type: vless
-  name: 🇺🇸 US-5 | 9PB
+  name: 🇺🇸 US-6 | 9PB
   server: y79jphnae.szf-1ebtukit4v5o-node.552213.xyz
   port: 3105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1591,7 +924,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-6 | 9PB
+  name: 🇺🇸 US-7 | 9PB
   server: ib0gkepme.szf-1ebtukit4v5o-node.552213.xyz
   port: 3105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1606,7 +939,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-7 | 9PB
+  name: 🇺🇸 US-8 | 9PB
   server: c41e1tole.szf-1ebtukit4v5o-node.552213.xyz
   port: 3105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -1621,21 +954,21 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: hysteria2
-  name: 🇺🇸 US-8 | 9PB
+  name: 🇺🇸 US-9 | 9PB
   server: qql808lte.szf-1ebtukit4v5o-node.552213.xyz
   port: 3106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usp-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-9 | 9PB
+  name: 🇺🇸 US-10 | 9PB
   server: a3pdaemge.szf-1ebtukit4v5o-node.552213.xyz
   port: 3106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usp-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-10 | 9PB
+  name: 🇺🇸 US-11 | 9PB
   server: o2306ibye.szf-1ebtukit4v5o-node.552213.xyz
   port: 3106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2107,7 +1440,7 @@ proxies:
   udp: true
   servername: pl-house-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-11 | 9PB
+  name: 🇺🇸 US-12 | 9PB
   server: lbhsk74ee.szf-1ebtukit4v5o-node.552213.xyz
   port: 10104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2116,7 +1449,7 @@ proxies:
   client-fingerprint: chrome
   servername: usc-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-12 | 9PB
+  name: 🇺🇸 US-13 | 9PB
   server: hqinae4ee.szf-1ebtukit4v5o-node.552213.xyz
   port: 10104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2125,7 +1458,7 @@ proxies:
   client-fingerprint: chrome
   servername: usc-ssl.552213.xyz
 - type: anytls
-  name: 🇺🇸 US-13 | 9PB
+  name: 🇺🇸 US-14 | 9PB
   server: 76j8srpje.szf-1ebtukit4v5o-node.552213.xyz
   port: 10104
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2134,7 +1467,7 @@ proxies:
   client-fingerprint: chrome
   servername: usc-ssl.552213.xyz
 - type: vless
-  name: 🇺🇸 US-14 | 9PB
+  name: 🇺🇸 US-15 | 9PB
   server: whfnd6vre.szf-1ebtukit4v5o-node.552213.xyz
   port: 10105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2149,7 +1482,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-15 | 9PB
+  name: 🇺🇸 US-16 | 9PB
   server: r9g4vj23e.szf-1ebtukit4v5o-node.552213.xyz
   port: 10105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2164,7 +1497,7 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: vless
-  name: 🇺🇸 US-16 | 9PB
+  name: 🇺🇸 US-17 | 9PB
   server: 70hdi71te.szf-1ebtukit4v5o-node.552213.xyz
   port: 10105
   uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -2179,21 +1512,21 @@ proxies:
     short-id: c6c33208
   network: tcp
 - type: hysteria2
-  name: 🇺🇸 US-17 | 9PB
+  name: 🇺🇸 US-18 | 9PB
   server: ubs6nofve.szf-1ebtukit4v5o-node.552213.xyz
   port: 10106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usc-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-18 | 9PB
+  name: 🇺🇸 US-19 | 9PB
   server: xsxg15cse.szf-1ebtukit4v5o-node.552213.xyz
   port: 10106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: usc-ssl.552213.xyz
 - type: hysteria2
-  name: 🇺🇸 US-19 | 9PB
+  name: 🇺🇸 US-20 | 9PB
   server: x5s6qvive.szf-1ebtukit4v5o-node.552213.xyz
   port: 10106
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
@@ -4710,525 +4043,16 @@ proxies:
   password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   udp: true
   servername: kr-ssl.552213.xyz
-- name: 🇦🇹 AT-1 | Lifetime
-  server: 82.110.60.89
-  type: vmess
-  country: 🇬🇧GB
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1023
-- alterId: 0
-  cipher: auto
-  name: 🇦🇺 AU-1 | Lifetime
-  network: tcp
-  port: 1270
-  server: 158.173.18.208
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1298
-- name: 🇧🇬 BG-1 | Lifetime
-  server: 82.22.99.15
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1788
-- name: 🇧🇪 BE-1 | Lifetime
-  server: 82.152.192.201
-  type: vmess
-  country: 🇬🇧GB
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1760
-- name: 🇧🇪 BE-2 | Lifetime
-  server: 188.191.111.49
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 493
-- name: 🇧🇪 BE-3 | Lifetime
-  server: 188.191.111.9
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 537
-- name: 🇧🇪 BE-4 | Lifetime
-  server: 188.191.111.19
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 536
-- name: 🇧🇪 BE-5 | Lifetime
-  server: 188.191.111.39
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 508
-- name: 🇧🇪 BE-6 | Lifetime
-  server: 188.191.111.6
-  type: vmess
-  country: 🇺🇦UA
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1749
-- name: 🇧🇪 BE-7 | Lifetime
-  server: 188.191.111.46
-  type: vmess
-  country: 🇺🇦UA
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1065
-- name: 🇧🇪 BE-8 | Lifetime
-  server: 188.191.111.18
-  type: vmess
-  country: 🇺🇦UA
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1507
-- name: 🇵🇱 PL-1 | Lifetime
-  server: 84.20.4.84
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 548
 - name: 🇩🇪 DE-1 | Lifetime
-  server: 158.173.140.9
+  server: 151.242.31.198
   type: ss
-  country: 🇩🇰DK
+  country: 🇮🇷IR
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-  delay: 1427
+  delay: 2654
 - name: 🇩🇪 DE-2 | Lifetime
-  server: 82.153.62.63
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 469
-- name: 🇩🇪 DE-3 | Lifetime
-  server: 82.153.62.36
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 508
-- name: 🇩🇪 DE-4 | Lifetime
-  server: 82.153.62.108
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 2467
-- name: 🇩🇪 DE-5 | Lifetime
-  server: 82.153.62.81
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1160
-- name: 🇩🇪 DE-6 | Lifetime
-  server: 82.153.62.27
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 498
-- name: 🇩🇪 DE-7 | Lifetime
-  server: 82.153.62.72
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 459
-- name: 🇩🇪 DE-8 | Lifetime
-  server: 82.153.62.190
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 477
-- name: 🇩🇪 DE-9 | Lifetime
-  server: 82.153.62.90
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 444
-- name: 🇩🇪 DE-10 | Lifetime
-  server: 82.153.62.6
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 706
-- name: 🇩🇪 DE-11 | Lifetime
-  server: 82.153.62.187
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 705
-- name: 🇩🇪 DE-12 | Lifetime
-  server: 158.173.140.8
-  type: vmess
-  country: 🇩🇰DK
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1008
-- name: 🇩🇪 DE-13 | Lifetime
-  server: 82.153.62.151
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 737
-- name: 🇩🇪 DE-14 | Lifetime
-  server: 82.153.62.62
-  type: vmess
-  country: 🇬🇧GB
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 752
-- name: 🇩🇪 DE-15 | Lifetime
-  server: 82.153.62.105
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1909
-- name: 🇩🇪 DE-16 | Lifetime
-  server: 82.153.62.33
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 799
-- name: 🇩🇪 DE-17 | Lifetime
-  server: 82.153.62.24
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 722
-- name: 🇩🇪 DE-18 | Lifetime
-  server: 82.153.62.89
-  type: vmess
-  country: 🇬🇧GB
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 710
-- name: 🇩🇪 DE-19 | Lifetime
-  server: 151.242.31.171
-  port: 19999
-  type: ss
-  country: 🇮🇷 IR
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 590
-- name: 🇩🇪 DE-20 | Lifetime
-  server: 151.242.31.162
-  port: 19999
-  type: ss
-  country: 🇮🇷 IR
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 578
-- name: 🇩🇪 DE-21 | Lifetime
-  server: 151.242.31.144
-  type: ss
-  country: 🇮🇷IR
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 575
-- name: 🇩🇪 DE-22 | Lifetime
-  server: 151.242.31.197
-  type: vmess
-  country: 🇮🇷IR
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1494
-- name: 🇩🇪 DE-23 | Lifetime
-  server: 158.173.140.208
-  type: vmess
-  country: 🇩🇰DK
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 884
-- name: 🇩🇪 DE-24 | Lifetime
-  server: 151.242.31.6
-  type: vmess
-  country: 🇮🇷IR
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 858
-- name: 🇩🇪 DE-25 | Lifetime
-  server: 64.204.147.252
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 564
-- name: 🇩🇪 DE-26 | Lifetime
-  server: 64.204.147.234
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1374
-- name: 🇩🇪 DE-27 | Lifetime
-  server: 64.204.147.99
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 601
-- name: 🇩🇪 DE-28 | Lifetime
-  server: 64.204.147.126
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 566
-- name: 🇩🇪 DE-29 | Lifetime
-  server: 64.204.147.108
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 547
-- name: 🇩🇪 DE-30 | Lifetime
-  server: 64.204.147.9
-  port: 19999
-  type: ss
-  country: 🇺🇸 US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 542
-- name: 🇩🇪 DE-31 | Lifetime
-  server: 64.204.147.207
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 2746
-- name: 🇩🇪 DE-32 | Lifetime
-  server: 64.204.147.81
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 586
-- name: 🇩🇪 DE-33 | Lifetime
-  server: 64.204.147.117
-  port: 19999
-  type: ss
-  country: 🇺🇸 US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1530
-- name: 🇩🇪 DE-34 | Lifetime
-  server: 82.153.62.18
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 2060
-- name: 🇩🇪 DE-35 | Lifetime
-  server: 64.204.147.225
-  port: 19999
-  type: ss
-  country: 🇺🇸 US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 520
-- name: 🇩🇪 DE-36 | Lifetime
-  server: 64.204.147.45
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 558
-- name: 🇩🇪 DE-37 | Lifetime
-  server: 64.204.147.144
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1415
-- name: 🇩🇪 DE-38 | Lifetime
-  server: 64.204.147.72
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 597
-- name: 🇩🇪 DE-39 | Lifetime
-  server: 64.204.147.153
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 591
-- name: 🇩🇪 DE-40 | Lifetime
-  server: 64.204.147.63
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1548
-- name: 🇩🇪 DE-41 | Lifetime
-  server: 64.204.147.150
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 818
-- name: 🇩🇪 DE-42 | Lifetime
-  server: 64.204.147.51
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 836
-- name: 🇩🇪 DE-43 | Lifetime
-  server: 64.204.147.188
+  server: 64.204.147.197
   type: vmess
   country: 🇺🇸US
   port: 1270
@@ -5238,9 +4062,9 @@ proxies:
   network: tcp
   tls: true
   skip-cert-verify: true
-  delay: 1902
-- name: 🇩🇪 DE-44 | Lifetime
-  server: 64.204.147.60
+  delay: 2270
+- name: 🇺🇸 US-1 | Lifetime
+  server: 173.232.182.114
   type: vmess
   country: 🇺🇸US
   port: 11371
@@ -5250,53 +4074,9 @@ proxies:
   network: tcp
   tls: true
   skip-cert-verify: true
-  delay: 1433
-- name: 🇩🇪 DE-45 | Lifetime
-  server: 82.153.62.154
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 481
-- name: 🇩🇪 DE-46 | Lifetime
-  server: 64.204.147.215
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 2559
-- name: 🇩🇪 DE-47 | Lifetime
-  server: 64.204.147.125
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1813
-- name: 🇩🇪 DE-48 | Lifetime
-  server: 64.204.147.107
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1261
-- name: 🇩🇪 DE-49 | Lifetime
-  server: 64.204.147.96
+  delay: 723
+- name: 🇺🇸 US-2 | Lifetime
+  server: 76.9.109.15
   type: vmess
   country: 🇺🇸US
   port: 11371
@@ -5306,526 +4086,9 @@ proxies:
   network: tcp
   tls: true
   skip-cert-verify: true
-  delay: 2149
-- name: 🇩🇪 DE-50 | Lifetime
-  server: 82.153.62.163
-  port: 19999
-  type: ss
-  country: 🇬🇧 GB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 441
-- cipher: aes-256-gcm
-  name: 🇩🇪 DE-51 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.9
-  type: ss
-  udp: true
-  delay: 483
-- name: 🇩🇪 DE-52 | Lifetime
-  server: 82.153.62.117
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 477
-- name: 🇩🇪 DE-53 | Lifetime
-  server: 82.153.62.136
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 510
-- name: 🇳🇱 NL-1 | Lifetime
-  server: netherlandemg.zeromusix.top
-  type: ss
-  country: 🇮🇷IR
-  port: 6464
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
-  cipher: chacha20-ietf-poly1305
-  delay: 824
-- name: 🇳🇱 NL-2 | Lifetime
-  server: 95.155.131.33
-  type: vmess
-  country: 🇳🇱NL
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 2234
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA-1 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.171
-  type: ss
-  udp: true
-  delay: 1507
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA-2 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.81
-  type: ss
-  udp: true
-  delay: 526
-- name: 🇨🇦 CA-3 | Lifetime
-  server: 178.93.212.90
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 2389
-- name: 🇨🇦 CA-4 | Lifetime
-  server: 178.93.212.225
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 517
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-5 | Lifetime
-  network: tcp
-  port: 1270
-  server: 178.93.212.134
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 781
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-6 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.231
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2378
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-7 | Lifetime
-  network: raw
-  port: 11371
-  server: 178.93.212.96
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1272
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-8 | Lifetime
-  network: tcp
-  port: 1270
-  server: 178.93.212.125
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1261
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-9 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2323
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-10 | Lifetime
-  network: raw
-  port: 11371
-  server: 178.93.212.159
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1533
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-11 | Lifetime
-  network: tcp
-  port: 1270
-  server: 178.93.212.224
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1059
-- name: 🇨🇦 CA-12 | Lifetime
-  server: 178.93.212.99
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 542
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-13 | Lifetime
-  network: tcp
-  port: 1270
-  server: 178.93.212.143
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1064
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-14 | Lifetime
-  network: tcp
-  port: 1270
-  server: 178.93.212.233
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 766
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-15 | Lifetime
-  network: raw
-  port: 1270
-  server: 178.93.212.107
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2195
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-16 | Lifetime
-  network: raw
-  port: 1270
-  server: 178.93.212.170
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1117
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-17 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.114
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 811
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-18 | Lifetime
-  network: tcp
-  port: 1270
-  server: 178.93.212.161
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1150
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-19 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1090
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-20 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.168
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 801
-- name: 🇨🇦 CA-21 | Lifetime
-  server: 178.93.212.42
-  type: vmess
-  country: 🇺🇦UA
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 807
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-22 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.195
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1118
-- name: 🇨🇦 CA-23 | Lifetime
-  server: 178.93.212.27
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 546
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-24 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.123
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1071
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-25 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 855
-- name: 🇨🇦 CA-26 | Lifetime
-  server: 178.93.212.177
-  type: vmess
-  country: 🇺🇦UA
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1840
-- name: 🇨🇦 CA-27 | Lifetime
-  server: 178.93.212.35
-  type: vmess
-  country: 🇺🇦UA
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 2147
-- name: 🇨🇦 CA-28 | Lifetime
-  server: 178.93.212.6
-  type: vmess
-  country: 🇺🇦UA
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 839
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-29 | Lifetime
-  network: tcp
-  port: 11371
-  server: 178.93.212.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 765
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA-30 | Lifetime
-  network: raw
-  port: 11371
-  server: 178.93.212.150
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1366
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA-31 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.36
-  type: ss
-  udp: true
-  delay: 533
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA-32 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.162
-  type: ss
-  udp: true
-  delay: 2342
-- name: 🇨🇦 CA-33 | Lifetime
-  server: 178.93.212.207
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1547
-- name: 🇨🇦 CA-34 | Lifetime
-  server: 178.93.212.234
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 532
-- name: 🇨🇦 CA-35 | Lifetime
-  server: 178.93.212.45
-  type: ss
-  country: 🇺🇦UA
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 527
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA-36 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.216
-  type: ss
-  udp: true
-  delay: 553
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA-37 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.189
-  type: ss
-  udp: true
-  delay: 532
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA-38 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.144
-  type: ss
-  udp: true
-  delay: 1315
-- cipher: aes-256-gcm
-  name: 🇺🇸 US-1 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.4.209
-  type: ss
-  udp: true
-  delay: 1493
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-2 | Lifetime
-  network: tcp
-  port: 1270
-  server: 158.173.4.208
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 938
+  delay: 1017
 - name: 🇺🇸 US-3 | Lifetime
-  server: 173.232.182.87
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 718
-- name: 🇺🇸 US-4 | Lifetime
-  server: 173.232.182.96
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1715
-- name: 🇺🇸 US-5 | Lifetime
-  server: 173.232.182.143
+  server: 40.27.216.35
   type: vmess
   country: 🇺🇸US
   port: 1270
@@ -5835,837 +4098,7 @@ proxies:
   network: tcp
   tls: true
   skip-cert-verify: true
-  delay: 1011
-- name: 🇺🇸 US-6 | Lifetime
-  server: 173.232.182.150
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1920
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-7 | Lifetime
-  network: tcp
-  port: 11371
-  server: 173.232.182.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 715
-- name: 🇺🇸 US-8 | Lifetime
-  server: 158.173.6.9
-  port: 19999
-  type: ss
-  country: 🇩🇰 DK
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 582
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-9 | Lifetime
-  network: raw
-  port: 1270
-  server: 173.232.182.161
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1936
-- name: 🇺🇸 US-10 | Lifetime
-  server: 173.232.182.132
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 704
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-11 | Lifetime
-  network: tcp
-  port: 11371
-  server: 173.232.182.168
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1952
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-12 | Lifetime
-  network: tcp
-  port: 11371
-  server: 173.232.182.123
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 712
-- name: 🇺🇸 US-13 | Lifetime
-  server: 158.173.6.209
-  type: ss
-  country: 🇩🇰DK
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 566
-- name: 🇺🇸 US-14 | Lifetime
-  server: 76.9.109.54
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1505
-- name: 🇺🇸 US-15 | Lifetime
-  server: 76.9.109.81
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 485
-- name: 🇺🇸 US-16 | Lifetime
-  server: 76.9.109.72
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 481
-- name: 🇺🇸 US-17 | Lifetime
-  server: 76.9.109.33
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 691
-- name: 🇺🇸 US-18 | Lifetime
-  server: 76.9.109.69
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 721
-- cipher: aes-256-gcm
-  name: 🇺🇸 US-19 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 76.9.109.63
-  type: ss
-  udp: true
-  delay: 1588
-- name: 🇺🇸 US-20 | Lifetime
-  server: 76.9.109.18
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1128
-- name: 🇺🇸 US-21 | Lifetime
-  server: 76.9.109.9
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1494
-- name: 🇺🇸 US-22 | Lifetime
-  server: 172.252.128.44
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 848
-- name: 🇺🇸 US-23 | Lifetime
-  server: 38.107.226.144
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1356
-- name: 🇺🇸 US-24 | Lifetime
-  server: 186.241.106.5
-  port: 443
-  type: trojan
-  country: 🇧🇷 BR
-  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
-  skip-cert-verify: true
-  udp: true
-  delay: 1822
-- name: 🇺🇸 US-25 | Lifetime
-  server: 45.43.206.125
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 628
-- name: 🇺🇸 US-26 | Lifetime
-  server: 193.151.160.8
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 793
-- name: 🇺🇸 US-27 | Lifetime
-  server: 62.169.132.9
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 635
-- cipher: aes-256-gcm
-  name: 🇺🇸 US-28 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.81
-  type: ss
-  udp: true
-  delay: 1588
-- cipher: aes-256-gcm
-  name: 🇺🇸 US-29 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.9
-  type: ss
-  udp: true
-  delay: 560
-- cipher: aes-256-gcm
-  name: 🇺🇸 US-30 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.54
-  type: ss
-  udp: true
-  delay: 621
-- cipher: aes-256-gcm
-  name: 🇺🇸 US-31 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.27
-  type: ss
-  udp: true
-  delay: 568
-- cipher: aes-256-gcm
-  name: 🇺🇸 US-32 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.63
-  type: ss
-  udp: true
-  delay: 1541
-- name: 🇺🇸 US-33 | Lifetime
-  server: 40.27.216.72
-  type: ss
-  country: 🇺🇸US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 555
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 US-34 | Lifetime
-  network: tcp
-  port: 11371
-  server: 40.27.216.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 849
-- name: 🇺🇸 US-35 | Lifetime
-  server: 40.27.216.53
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1817
-- name: 🇺🇸 US-36 | Lifetime
-  server: 40.27.216.78
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1217
-- name: 🇺🇸 US-37 | Lifetime
-  server: 40.27.216.69
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1124
-- name: 🇳🇴 NO-1 | Lifetime
-  server: 217.79.117.20
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 2326
-- name: 🇸🇪 SE-1 | Lifetime
-  server: 151.247.88.54
-  type: ss
-  country: 🇮🇷IR
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 480
-- name: 🇸🇪 SE-2 | Lifetime
-  server: 151.247.88.45
-  type: ss
-  country: 🇮🇷IR
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 492
-- name: 🇸🇪 SE-3 | Lifetime
-  server: 151.247.88.27
-  type: ss
-  country: 🇮🇷IR
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 480
-- name: 🇸🇪 SE-4 | Lifetime
-  server: 151.247.88.42
-  type: vmess
-  country: 🇮🇷IR
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 816
-- name: 🇸🇪 SE-5 | Lifetime
-  server: 151.247.88.78
-  type: vmess
-  country: 🇮🇷IR
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 906
-- name: 🇨🇭 CH-1 | Lifetime
-  server: 178.83.209.60
-  type: vmess
-  country: 🇨🇭CH
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 2265
-- name: 🇨🇭 CH-2 | Lifetime
-  server: 82.153.233.81
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 524
-- name: 🇨🇭 CH-3 | Lifetime
-  server: 82.153.233.27
-  type: ss
-  country: 🇬🇧GB
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 2016
-- name: 🇨🇭 CH-4 | Lifetime
-  server: 82.153.233.42
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 676
-- name: 🇹🇲 TM-1 | Lifetime
-  server: 212.60.154.8
-  type: vmess
-  country: 🇩🇪DE
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 822
-- name: 🇪🇸 ES-1 | Lifetime
-  server: 93.177.115.54
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 605
-- name: 🇪🇸 ES-2 | Lifetime
-  server: 93.177.115.45
-  port: 19999
-  type: ss
-  country: 🇪🇸 ES
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 618
-- name: 🇪🇸 ES-3 | Lifetime
-  server: 93.177.115.78
-  type: vmess
-  country: 🇪🇸ES
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1246
-- name: 🇪🇸 ES-4 | Lifetime
-  server: 93.177.115.96
-  type: vmess
-  country: 🇪🇸ES
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1283
-- name: 🇪🇸 ES-5 | Lifetime
-  server: 93.177.115.63
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 638
-- name: 🇪🇸 ES-6 | Lifetime
-  server: 93.177.115.27
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1911
-- name: 🇪🇸 ES-7 | Lifetime
-  server: 93.177.115.36
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 640
-- name: 🇪🇸 ES-8 | Lifetime
-  server: 93.177.115.9
-  port: 19999
-  type: ss
-  country: 🇪🇸 ES
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1900
-- name: 🇪🇸 ES-9 | Lifetime
-  server: 93.177.115.72
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 608
-- name: 🇪🇸 ES-10 | Lifetime
-  server: 93.177.115.18
-  port: 19999
-  type: ss
-  country: 🇪🇸 ES
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 606
-- name: 🇪🇸 ES-11 | Lifetime
-  server: 93.177.115.99
-  type: ss
-  country: 🇪🇸ES
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 658
-- name: 🇪🇸 ES-12 | Lifetime
-  server: 93.177.115.81
-  port: 19999
-  type: ss
-  country: 🇪🇸 ES
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 623
-- name: 🇪🇸 ES-13 | Lifetime
-  server: 151.247.78.15
-  type: vmess
-  country: 🇮🇷IR
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 1774
-- name: 🇸🇬 SG-1 | Lifetime
-  server: 158.173.142.9
-  port: 19999
-  type: ss
-  country: 🇩🇰 DK
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1796
-- name: 🇸🇬 SG-2 | Lifetime
-  server: 158.173.142.209
-  type: ss
-  country: 🇩🇰DK
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 800
-- name: 🇳🇿 NZ-1 | Lifetime
-  server: 151.241.36.18
-  type: ss
-  country: 🇮🇷IR
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1077
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT-1 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-  udp: true
-  delay: 599
-- name: 🇮🇹 IT-2 | Lifetime
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 593
-- name: 🇮🇹 IT-3 | Lifetime
-  server: 202.50.253.45
-  port: 2999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 612
-- name: 🇮🇹 IT-4 | Lifetime
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1602
-- name: 🇮🇹 IT-5 | Lifetime
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1580
-- name: 🇮🇹 IT-6 | Lifetime
-  server: 202.50.253.54
-  type: ss
-  country: 🇳🇿NZ
-  port: 2999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 591
-- name: 🇮🇹 IT-7 | Lifetime
-  server: 202.50.253.119
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 592
-- name: 🇮🇹 IT-8 | Lifetime
-  server: 202.50.253.123
-  type: vmess
-  country: 🇳🇿NZ
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 986
-- name: 🇮🇹 IT-9 | Lifetime
-  server: 202.50.253.6
-  type: vmess
-  country: 🇳🇿NZ
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 978
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT-10 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  type: ss
-  udp: true
-  delay: 609
-- name: 🇮🇹 IT-11 | Lifetime
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 598
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT-12 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-  delay: 621
-- name: 🇮🇹 IT-13 | Lifetime
-  server: 202.50.253.36
-  type: ss
-  country: 🇳🇿NZ
-  port: 2999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 561
-- name: 🇮🇹 IT-14 | Lifetime
-  server: 202.50.253.27
-  port: 2999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 599
-- name: 🇮🇹 IT-15 | Lifetime
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 564
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT-16 | Lifetime
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  type: ss
-  udp: true
-  delay: 575
-- name: 🇮🇹 IT-17 | Lifetime
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  country: 🇳🇿 NZ
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1397
-- name: 🇬🇧 GB-1 | Lifetime
-  server: 158.173.134.9
-  type: ss
-  country: 🇩🇰DK
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  delay: 1495
-- name: 🇬🇧 GB-2 | Lifetime
-  server: uk01a.anyco.vip
-  type: vmess
-  country: 🇺🇸US
-  port: 443
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: www.bing.com
-  tls: true
-  skip-cert-verify: true
-  ws-opts:
-    path: /ccLS/fsldse_192.m3u8
-    headers:
-      HOST: www.bing.com
-  delay: 1196
-- name: 🇬🇧 GB-3 | Lifetime
-  server: 176.126.194.15
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 2749
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 GB-4 | Lifetime
-  network: tcp
-  port: 11371
-  server: 176.126.194.42
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 912
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 GB-5 | Lifetime
-  network: tcp
-  port: 1270
-  server: 176.126.194.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 1877
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 GB-6 | Lifetime
-  network: tcp
-  port: 1270
-  server: 176.126.194.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 884
-- name: 🇬🇧 GB-7 | Lifetime
-  server: 176.126.194.6
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 859
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 GB-8 | Lifetime
-  network: tcp
-  port: 11371
-  server: 176.126.194.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  delay: 2441
-- name: 🇬🇧 GB-9 | Lifetime
-  server: 176.126.194.24
-  type: vmess
-  country: 🇬🇧GB
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  skip-cert-verify: true
-  delay: 892
+  delay: 2794
 - name: 🇨🇳 CN-1 | Lifetime
   server: 120.48.133.162
   type: vmess
@@ -6678,39 +4111,84 @@ proxies:
   skip-cert-verify: true
   ws-opts:
     path: /
-  delay: 191
+  delay: 416
 - name: 🇨🇳 CN-2 | Lifetime
-  server: 27.42.148.3
-  type: vmess
-  country: 🇨🇳CN
-  port: 22222
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
-  network: tcp
-  skip-cert-verify: true
-  delay: 264
-- name: 🇨🇳 CN-3 | Lifetime
-  server: guangzhou.ednovas.life
-  type: vmess
-  country: 🇨🇳CN
-  port: 22222
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
-  network: tcp
-  skip-cert-verify: true
-  delay: 519
-- name: 🇨🇳 CN-4 | Lifetime
-  server: 74.52.13.138
+  server: tyy129.magiclampcloud.com
   type: trojan
-  country: 🇺🇸US
-  port: 29000
-  password: b719b719-4dfa-43ba-af5b-904df680ee3f
+  country: 🇨🇳CN
+  port: 59443
+  password: ad2ac27a9fa52023755a961d77632f23
   skip-cert-verify: true
   udp: true
-  delay: 329
-  servername: www.biliimg.com
+  delay: 351
+- name: 🇨🇳 CN-3 | Lifetime
+  server: ja262.magiclampcloud.cn
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 43deb843e3f5da502d0b394995fc42d2
+  skip-cert-verify: true
+  udp: true
+  delay: 165
+  servername: ja262.magiclampcloud.cn
+- name: 🇨🇳 CN-4 | Lifetime
+  server: ja262.magiclampcloud.cn
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 2fa9fbc5087f5905380fcac2479e2156
+  skip-cert-verify: true
+  udp: true
+  delay: 350
+  servername: ja262.magiclampcloud.cn
+- name: 🇨🇳 CN-5 | Lifetime
+  server: ja304.magiclampcloud.cn
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 06cf12a7fab279375e55e2f0cfdef381
+  skip-cert-verify: true
+  udp: true
+  delay: 140
+- name: 🇨🇳 CN-6 | Lifetime
+  server: tyy129.magiclampcloud.com
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 35d0b407d742f02e3aceaa9c28f60e15
+  skip-cert-verify: true
+  udp: true
+  delay: 139
+  servername: tyy129.magiclampcloud.com
+- name: 🇨🇳 CN-7 | Lifetime
+  server: tyy129.magiclampcloud.com
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 5f9b5bfbf52c85aeddefdca3abc694b1
+  skip-cert-verify: true
+  udp: true
+  delay: 349
+  servername: tyy129.magiclampcloud.com
+- name: 🇨🇳 CN-8 | Lifetime
+  server: tyy129.magiclampcloud.com
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: b6fde90b3a0080e7547099633e8d4a32
+  skip-cert-verify: true
+  udp: true
+  delay: 269
+  servername: tyy129.magiclampcloud.com
+- name: 🇨🇳 CN-9 | Lifetime
+  server: tyy129.magiclampcloud.com
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 0255972f1b5cc33c6f87fbc561085684
+  skip-cert-verify: true
+  udp: true
+  delay: 349
 - type: vless
   name: 🇯🇵 JP-1 | Sub3
   server: jpg1api.jumpernode.site
@@ -7132,15 +4610,6 @@ proxies:
     public-key: GeKuYNeAqQQkTN9OMJxXA9I-rXs7IiGh4Sl82crCITc
     short-id: 6281f3ef81187ad8
 - type: anytls
-  name: 🇭🇰 HK-1 | Filter
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  udp: true
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  servername: docs.microsoft.com
-- type: anytls
   name: 🇭🇰 HK-2 | Filter
   server: 5641sdds.df6h451rh.xin
   port: 443
@@ -7413,8 +4882,29 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: ss
+  name: 🇮🇹 IT-5 | Filter
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇮🇹 IT-6 | Filter
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
   name: 🇮🇹 IT-7 | Filter
   server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇮🇹 IT-8 | Filter
+  server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -8076,119 +5566,71 @@ proxy-groups:
 - name: ⚡️ 全自动测速
   type: url-test
   proxies:
+  - 🇭🇰 HK-1 | 8EB
+  - 🇬🇧 GB-1 | 8EB
+  - 🇹🇭 TH-1 | 8EB
+  - 🇰🇷 KR-1 | 8EB
+  - 🇳🇱 NL-1 | 8EB
+  - 🇹🇼 TW-1 | 8EB
   - 🇺🇸 US-1 | 8EB
+  - 🇫🇷 FR-1 | 8EB
   - 🇺🇸 US-2 | 8EB
+  - 🇹🇭 TH-2 | 8EB
   - 🇺🇸 US-3 | 8EB
   - 🇺🇸 US-4 | 8EB
   - 🇺🇸 US-5 | 8EB
-  - 🇸🇪 SE-1 | 8EB
-  - 🇳🇱 NL-1 | 8EB
-  - 🇳🇱 NL-2 | 8EB
-  - 🇳🇱 NL-3 | 8EB
-  - 🇩🇪 DE-1 | 8EB
-  - 🇩🇪 DE-2 | 8EB
-  - 🇩🇪 DE-3 | 8EB
-  - 🇩🇪 DE-4 | 8EB
-  - 🇩🇪 DE-5 | 8EB
-  - 🇩🇪 DE-6 | 8EB
-  - 🇩🇪 DE-7 | 8EB
-  - 🇩🇪 DE-8 | 8EB
-  - 🇩🇪 DE-9 | 8EB
-  - 🇩🇪 DE-10 | 8EB
-  - 🇩🇪 DE-11 | 8EB
-  - 🇩🇪 DE-12 | 8EB
-  - 🇩🇪 DE-13 | 8EB
-  - 🇩🇪 DE-14 | 8EB
-  - 🇨🇭 CH-1 | 8EB
-  - 🇨🇭 CH-2 | 8EB
-  - 🇧🇪 BE-1 | 8EB
+  - 🇹🇭 TH-3 | 8EB
   - 🇺🇸 US-6 | 8EB
-  - 🇺🇸 US-7 | 8EB
-  - 🇺🇸 US-8 | 8EB
-  - 🇺🇸 US-9 | 8EB
-  - 🇺🇸 US-10 | 8EB
-  - 🇺🇸 US-11 | 8EB
-  - 🇺🇸 US-12 | 8EB
-  - 🇺🇸 US-13 | 8EB
-  - 🇺🇸 US-14 | 8EB
-  - 🇺🇸 US-15 | 8EB
-  - 🇺🇸 US-16 | 8EB
-  - 🇺🇸 US-17 | 8EB
-  - 🇺🇸 US-18 | 8EB
-  - 🇺🇸 US-19 | 8EB
-  - 🇺🇸 US-20 | 8EB
-  - 🇺🇸 US-21 | 8EB
-  - 🇺🇸 US-22 | 8EB
-  - 🇺🇸 US-23 | 8EB
-  - 🇺🇸 US-24 | 8EB
-  - 🇺🇸 US-25 | 8EB
-  - 🇺🇸 US-26 | 8EB
-  - 🇺🇸 US-27 | 8EB
-  - 🇺🇸 US-28 | 8EB
-  - 🇺🇸 US-29 | 8EB
-  - 🇺🇸 US-30 | 8EB
-  - 🇺🇸 US-31 | 8EB
-  - 🇺🇸 US-32 | 8EB
-  - 🇺🇸 US-33 | 8EB
-  - 🇺🇸 US-34 | 8EB
-  - 🇺🇸 US-35 | 8EB
-  - 🇸🇬 SG-1 | 8EB
-  - 🇸🇬 SG-2 | 8EB
-  - 🇸🇪 SE-2 | 8EB
-  - 🇸🇪 SE-3 | 8EB
   - 🇵🇭 PH-1 | 8EB
+  - 🇳🇱 NL-2 | 8EB
+  - 🇵🇭 PH-2 | 8EB
+  - 🇹🇭 TH-4 | 8EB
+  - 🇩🇪 DE-1 | 8EB
+  - 🇺🇸 US-7 | 8EB
+  - 🇹🇭 TH-5 | 8EB
+  - 🇳🇱 NL-3 | 8EB
+  - 🇸🇬 SG-1 | 8EB
+  - 🇸🇪 SE-1 | 8EB
+  - 🇮🇩 ID-1 | 8EB
+  - 🇮🇱 IL-1 | 8EB
   - 🇳🇱 NL-4 | 8EB
   - 🇳🇱 NL-5 | 8EB
-  - 🇲🇽 MX-1 | 8EB
-  - 🇬🇧 GB-1 | 8EB
-  - 🇬🇧 GB-2 | 8EB
-  - 🇬🇧 GB-3 | 8EB
-  - 🇬🇧 GB-4 | 8EB
-  - 🇬🇧 GB-5 | 8EB
-  - 🇬🇧 GB-6 | 8EB
-  - 🇬🇧 GB-7 | 8EB
-  - 🇬🇧 GB-8 | 8EB
-  - 🇬🇧 GB-9 | 8EB
-  - 🇪🇸 ES-1 | 8EB
-  - 🇪🇸 ES-2 | 8EB
-  - 🇪🇸 ES-3 | 8EB
-  - 🇪🇸 ES-4 | 8EB
-  - 🇪🇸 ES-5 | 8EB
-  - 🇪🇸 ES-6 | 8EB
-  - 🇪🇸 ES-7 | 8EB
-  - 🇪🇸 ES-8 | 8EB
-  - 🇪🇸 ES-9 | 8EB
-  - 🇪🇸 ES-10 | 8EB
-  - 🇪🇸 ES-11 | 8EB
-  - 🇩🇪 DE-15 | 8EB
-  - 🇩🇪 DE-16 | 8EB
-  - 🇩🇪 DE-17 | 8EB
-  - 🇩🇪 DE-18 | 8EB
-  - 🇩🇪 DE-19 | 8EB
-  - 🇩🇪 DE-20 | 8EB
-  - 🇩🇪 DE-21 | 8EB
-  - 🇩🇪 DE-22 | 8EB
-  - 🇩🇪 DE-23 | 8EB
-  - 🇩🇪 DE-24 | 8EB
-  - 🇩🇪 DE-25 | 8EB
-  - 🇩🇪 DE-26 | 8EB
-  - 🇩🇪 DE-27 | 8EB
-  - 🇨🇭 CH-3 | 8EB
-  - 🇨🇭 CH-4 | 8EB
-  - 🇨🇭 CH-5 | 8EB
-  - 🇨🇭 CH-6 | 8EB
-  - 🇨🇭 CH-7 | 8EB
-  - 🇨🇭 CH-8 | 8EB
+  - 🇺🇸 US-8 | 8EB
+  - 🇮🇩 ID-2 | 8EB
+  - 🇪🇪 EE-1 | 8EB
   - 🇨🇦 CA-1 | 8EB
+  - 🇺🇸 US-9 | 8EB
+  - 🇧🇪 BE-1 | 8EB
+  - 🇺🇸 US-10 | 8EB
+  - 🇩🇪 DE-2 | 8EB
+  - 🇹🇭 TH-6 | 8EB
+  - 🇺🇸 US-11 | 8EB
+  - 🇹🇭 TH-7 | 8EB
+  - 🇩🇪 DE-3 | 8EB
+  - 🇺🇸 US-12 | 8EB
+  - 🇸🇬 SG-2 | 8EB
+  - 🇷🇺 RU-1 | 8EB
+  - 🇻🇳 VN-1 | 8EB
+  - 🇹🇭 TH-8 | 8EB
+  - 🇮🇩 ID-3 | 8EB
+  - 🇩🇪 DE-4 | 8EB
+  - 🇺🇸 US-13 | 8EB
+  - 🇳🇱 NL-6 | 8EB
+  - 🇩🇪 DE-5 | 8EB
+  - 🇯🇵 JP-1 | 8EB
+  - 🇺🇸 US-14 | 8EB
+  - 🇺🇸 US-15 | 8EB
   - 🇨🇦 CA-2 | 8EB
-  - 🇨🇦 CA-3 | 8EB
-  - 🇨🇦 CA-4 | 8EB
-  - 🇨🇦 CA-5 | 8EB
-  - 🇨🇦 CA-6 | 8EB
-  - 🇨🇦 CA-7 | 8EB
-  - 🇨🇦 CA-8 | 8EB
-  - 🇺🇳 UN-1 | 9PB
+  - 🇯🇵 JP-2 | 8EB
+  - 🇵🇱 PL-1 | 8EB
+  - 🇭🇰 HK-2 | 8EB
+  - 🇩🇪 DE-6 | 8EB
+  - 🇳🇱 NL-7 | 8EB
+  - 🇲🇽 MX-1 | 8EB
+  - 🇩🇪 DE-7 | 8EB
+  - 🇷🇺 RU-2 | 8EB
   - 🇺🇸 US-1 | 9PB
+  - 🇺🇸 US-2 | 9PB
   - 🇨🇦 CA-1 | 9PB
   - 🇭🇰 HK-1 | 9PB
   - 🇭🇰 HK-2 | 9PB
@@ -8208,7 +5650,6 @@ proxy-groups:
   - 🇸🇬 SG-7 | 9PB
   - 🇸🇬 SG-8 | 9PB
   - 🇸🇬 SG-9 | 9PB
-  - 🇺🇸 US-2 | 9PB
   - 🇺🇸 US-3 | 9PB
   - 🇺🇸 US-4 | 9PB
   - 🇺🇸 US-5 | 9PB
@@ -8217,6 +5658,7 @@ proxy-groups:
   - 🇺🇸 US-8 | 9PB
   - 🇺🇸 US-9 | 9PB
   - 🇺🇸 US-10 | 9PB
+  - 🇺🇸 US-11 | 9PB
   - 🇩🇪 DE-1 | 9PB
   - 🇩🇪 DE-2 | 9PB
   - 🇩🇪 DE-3 | 9PB
@@ -8262,7 +5704,6 @@ proxy-groups:
   - 🇵🇱 PL-7 | 9PB
   - 🇵🇱 PL-8 | 9PB
   - 🇵🇱 PL-9 | 9PB
-  - 🇺🇸 US-11 | 9PB
   - 🇺🇸 US-12 | 9PB
   - 🇺🇸 US-13 | 9PB
   - 🇺🇸 US-14 | 9PB
@@ -8271,6 +5712,7 @@ proxy-groups:
   - 🇺🇸 US-17 | 9PB
   - 🇺🇸 US-18 | 9PB
   - 🇺🇸 US-19 | 9PB
+  - 🇺🇸 US-20 | 9PB
   - 🇫🇷 FR-1 | 9PB
   - 🇫🇷 FR-2 | 9PB
   - 🇫🇷 FR-3 | 9PB
@@ -8514,205 +5956,20 @@ proxy-groups:
   - 🇰🇷 KR-16 | 9PB
   - 🇰🇷 KR-17 | 9PB
   - 🇰🇷 KR-18 | 9PB
-  - 🇦🇹 AT-1 | Lifetime
-  - 🇦🇺 AU-1 | Lifetime
-  - 🇧🇬 BG-1 | Lifetime
-  - 🇧🇪 BE-1 | Lifetime
-  - 🇧🇪 BE-2 | Lifetime
-  - 🇧🇪 BE-3 | Lifetime
-  - 🇧🇪 BE-4 | Lifetime
-  - 🇧🇪 BE-5 | Lifetime
-  - 🇧🇪 BE-6 | Lifetime
-  - 🇧🇪 BE-7 | Lifetime
-  - 🇧🇪 BE-8 | Lifetime
-  - 🇵🇱 PL-1 | Lifetime
   - 🇩🇪 DE-1 | Lifetime
   - 🇩🇪 DE-2 | Lifetime
-  - 🇩🇪 DE-3 | Lifetime
-  - 🇩🇪 DE-4 | Lifetime
-  - 🇩🇪 DE-5 | Lifetime
-  - 🇩🇪 DE-6 | Lifetime
-  - 🇩🇪 DE-7 | Lifetime
-  - 🇩🇪 DE-8 | Lifetime
-  - 🇩🇪 DE-9 | Lifetime
-  - 🇩🇪 DE-10 | Lifetime
-  - 🇩🇪 DE-11 | Lifetime
-  - 🇩🇪 DE-12 | Lifetime
-  - 🇩🇪 DE-13 | Lifetime
-  - 🇩🇪 DE-14 | Lifetime
-  - 🇩🇪 DE-15 | Lifetime
-  - 🇩🇪 DE-16 | Lifetime
-  - 🇩🇪 DE-17 | Lifetime
-  - 🇩🇪 DE-18 | Lifetime
-  - 🇩🇪 DE-19 | Lifetime
-  - 🇩🇪 DE-20 | Lifetime
-  - 🇩🇪 DE-21 | Lifetime
-  - 🇩🇪 DE-22 | Lifetime
-  - 🇩🇪 DE-23 | Lifetime
-  - 🇩🇪 DE-24 | Lifetime
-  - 🇩🇪 DE-25 | Lifetime
-  - 🇩🇪 DE-26 | Lifetime
-  - 🇩🇪 DE-27 | Lifetime
-  - 🇩🇪 DE-28 | Lifetime
-  - 🇩🇪 DE-29 | Lifetime
-  - 🇩🇪 DE-30 | Lifetime
-  - 🇩🇪 DE-31 | Lifetime
-  - 🇩🇪 DE-32 | Lifetime
-  - 🇩🇪 DE-33 | Lifetime
-  - 🇩🇪 DE-34 | Lifetime
-  - 🇩🇪 DE-35 | Lifetime
-  - 🇩🇪 DE-36 | Lifetime
-  - 🇩🇪 DE-37 | Lifetime
-  - 🇩🇪 DE-38 | Lifetime
-  - 🇩🇪 DE-39 | Lifetime
-  - 🇩🇪 DE-40 | Lifetime
-  - 🇩🇪 DE-41 | Lifetime
-  - 🇩🇪 DE-42 | Lifetime
-  - 🇩🇪 DE-43 | Lifetime
-  - 🇩🇪 DE-44 | Lifetime
-  - 🇩🇪 DE-45 | Lifetime
-  - 🇩🇪 DE-46 | Lifetime
-  - 🇩🇪 DE-47 | Lifetime
-  - 🇩🇪 DE-48 | Lifetime
-  - 🇩🇪 DE-49 | Lifetime
-  - 🇩🇪 DE-50 | Lifetime
-  - 🇩🇪 DE-51 | Lifetime
-  - 🇩🇪 DE-52 | Lifetime
-  - 🇩🇪 DE-53 | Lifetime
-  - 🇳🇱 NL-1 | Lifetime
-  - 🇳🇱 NL-2 | Lifetime
-  - 🇨🇦 CA-1 | Lifetime
-  - 🇨🇦 CA-2 | Lifetime
-  - 🇨🇦 CA-3 | Lifetime
-  - 🇨🇦 CA-4 | Lifetime
-  - 🇨🇦 CA-5 | Lifetime
-  - 🇨🇦 CA-6 | Lifetime
-  - 🇨🇦 CA-7 | Lifetime
-  - 🇨🇦 CA-8 | Lifetime
-  - 🇨🇦 CA-9 | Lifetime
-  - 🇨🇦 CA-10 | Lifetime
-  - 🇨🇦 CA-11 | Lifetime
-  - 🇨🇦 CA-12 | Lifetime
-  - 🇨🇦 CA-13 | Lifetime
-  - 🇨🇦 CA-14 | Lifetime
-  - 🇨🇦 CA-15 | Lifetime
-  - 🇨🇦 CA-16 | Lifetime
-  - 🇨🇦 CA-17 | Lifetime
-  - 🇨🇦 CA-18 | Lifetime
-  - 🇨🇦 CA-19 | Lifetime
-  - 🇨🇦 CA-20 | Lifetime
-  - 🇨🇦 CA-21 | Lifetime
-  - 🇨🇦 CA-22 | Lifetime
-  - 🇨🇦 CA-23 | Lifetime
-  - 🇨🇦 CA-24 | Lifetime
-  - 🇨🇦 CA-25 | Lifetime
-  - 🇨🇦 CA-26 | Lifetime
-  - 🇨🇦 CA-27 | Lifetime
-  - 🇨🇦 CA-28 | Lifetime
-  - 🇨🇦 CA-29 | Lifetime
-  - 🇨🇦 CA-30 | Lifetime
-  - 🇨🇦 CA-31 | Lifetime
-  - 🇨🇦 CA-32 | Lifetime
-  - 🇨🇦 CA-33 | Lifetime
-  - 🇨🇦 CA-34 | Lifetime
-  - 🇨🇦 CA-35 | Lifetime
-  - 🇨🇦 CA-36 | Lifetime
-  - 🇨🇦 CA-37 | Lifetime
-  - 🇨🇦 CA-38 | Lifetime
   - 🇺🇸 US-1 | Lifetime
   - 🇺🇸 US-2 | Lifetime
   - 🇺🇸 US-3 | Lifetime
-  - 🇺🇸 US-4 | Lifetime
-  - 🇺🇸 US-5 | Lifetime
-  - 🇺🇸 US-6 | Lifetime
-  - 🇺🇸 US-7 | Lifetime
-  - 🇺🇸 US-8 | Lifetime
-  - 🇺🇸 US-9 | Lifetime
-  - 🇺🇸 US-10 | Lifetime
-  - 🇺🇸 US-11 | Lifetime
-  - 🇺🇸 US-12 | Lifetime
-  - 🇺🇸 US-13 | Lifetime
-  - 🇺🇸 US-14 | Lifetime
-  - 🇺🇸 US-15 | Lifetime
-  - 🇺🇸 US-16 | Lifetime
-  - 🇺🇸 US-17 | Lifetime
-  - 🇺🇸 US-18 | Lifetime
-  - 🇺🇸 US-19 | Lifetime
-  - 🇺🇸 US-20 | Lifetime
-  - 🇺🇸 US-21 | Lifetime
-  - 🇺🇸 US-22 | Lifetime
-  - 🇺🇸 US-23 | Lifetime
-  - 🇺🇸 US-24 | Lifetime
-  - 🇺🇸 US-25 | Lifetime
-  - 🇺🇸 US-26 | Lifetime
-  - 🇺🇸 US-27 | Lifetime
-  - 🇺🇸 US-28 | Lifetime
-  - 🇺🇸 US-29 | Lifetime
-  - 🇺🇸 US-30 | Lifetime
-  - 🇺🇸 US-31 | Lifetime
-  - 🇺🇸 US-32 | Lifetime
-  - 🇺🇸 US-33 | Lifetime
-  - 🇺🇸 US-34 | Lifetime
-  - 🇺🇸 US-35 | Lifetime
-  - 🇺🇸 US-36 | Lifetime
-  - 🇺🇸 US-37 | Lifetime
-  - 🇳🇴 NO-1 | Lifetime
-  - 🇸🇪 SE-1 | Lifetime
-  - 🇸🇪 SE-2 | Lifetime
-  - 🇸🇪 SE-3 | Lifetime
-  - 🇸🇪 SE-4 | Lifetime
-  - 🇸🇪 SE-5 | Lifetime
-  - 🇨🇭 CH-1 | Lifetime
-  - 🇨🇭 CH-2 | Lifetime
-  - 🇨🇭 CH-3 | Lifetime
-  - 🇨🇭 CH-4 | Lifetime
-  - 🇹🇲 TM-1 | Lifetime
-  - 🇪🇸 ES-1 | Lifetime
-  - 🇪🇸 ES-2 | Lifetime
-  - 🇪🇸 ES-3 | Lifetime
-  - 🇪🇸 ES-4 | Lifetime
-  - 🇪🇸 ES-5 | Lifetime
-  - 🇪🇸 ES-6 | Lifetime
-  - 🇪🇸 ES-7 | Lifetime
-  - 🇪🇸 ES-8 | Lifetime
-  - 🇪🇸 ES-9 | Lifetime
-  - 🇪🇸 ES-10 | Lifetime
-  - 🇪🇸 ES-11 | Lifetime
-  - 🇪🇸 ES-12 | Lifetime
-  - 🇪🇸 ES-13 | Lifetime
-  - 🇸🇬 SG-1 | Lifetime
-  - 🇸🇬 SG-2 | Lifetime
-  - 🇳🇿 NZ-1 | Lifetime
-  - 🇮🇹 IT-1 | Lifetime
-  - 🇮🇹 IT-2 | Lifetime
-  - 🇮🇹 IT-3 | Lifetime
-  - 🇮🇹 IT-4 | Lifetime
-  - 🇮🇹 IT-5 | Lifetime
-  - 🇮🇹 IT-6 | Lifetime
-  - 🇮🇹 IT-7 | Lifetime
-  - 🇮🇹 IT-8 | Lifetime
-  - 🇮🇹 IT-9 | Lifetime
-  - 🇮🇹 IT-10 | Lifetime
-  - 🇮🇹 IT-11 | Lifetime
-  - 🇮🇹 IT-12 | Lifetime
-  - 🇮🇹 IT-13 | Lifetime
-  - 🇮🇹 IT-14 | Lifetime
-  - 🇮🇹 IT-15 | Lifetime
-  - 🇮🇹 IT-16 | Lifetime
-  - 🇮🇹 IT-17 | Lifetime
-  - 🇬🇧 GB-1 | Lifetime
-  - 🇬🇧 GB-2 | Lifetime
-  - 🇬🇧 GB-3 | Lifetime
-  - 🇬🇧 GB-4 | Lifetime
-  - 🇬🇧 GB-5 | Lifetime
-  - 🇬🇧 GB-6 | Lifetime
-  - 🇬🇧 GB-7 | Lifetime
-  - 🇬🇧 GB-8 | Lifetime
-  - 🇬🇧 GB-9 | Lifetime
   - 🇨🇳 CN-1 | Lifetime
   - 🇨🇳 CN-2 | Lifetime
   - 🇨🇳 CN-3 | Lifetime
   - 🇨🇳 CN-4 | Lifetime
+  - 🇨🇳 CN-5 | Lifetime
+  - 🇨🇳 CN-6 | Lifetime
+  - 🇨🇳 CN-7 | Lifetime
+  - 🇨🇳 CN-8 | Lifetime
+  - 🇨🇳 CN-9 | Lifetime
   - 🇯🇵 JP-1 | Sub3
   - 🇯🇵 JP-2 | Sub3
   - 🇺🇸 US-1 | Sub3
@@ -8741,7 +5998,6 @@ proxy-groups:
   - 🇭🇰 HK-4 | Sub3
   - 🇺🇳 UN-3 | Sub3
   - 🇺🇳 UN-4 | Sub3
-  - 🇭🇰 HK-1 | Filter
   - 🇭🇰 HK-2 | Filter
   - 🇭🇰 HK-3 | Filter
   - 🇭🇰 HK-4 | Filter
@@ -8768,7 +6024,10 @@ proxy-groups:
   - 🇮🇹 IT-2 | Filter
   - 🇮🇹 IT-3 | Filter
   - 🇮🇹 IT-4 | Filter
+  - 🇮🇹 IT-5 | Filter
+  - 🇮🇹 IT-6 | Filter
   - 🇮🇹 IT-7 | Filter
+  - 🇮🇹 IT-8 | Filter
   - 🇪🇸 ES-1 | Filter
   - 🇪🇸 ES-2 | Filter
   - 🇫🇷 FR-1 | Filter
@@ -8821,122 +6080,74 @@ proxy-groups:
 - name: 📦 8EB
   type: select
   proxies:
+  - 🇭🇰 HK-1 | 8EB
+  - 🇬🇧 GB-1 | 8EB
+  - 🇹🇭 TH-1 | 8EB
+  - 🇰🇷 KR-1 | 8EB
+  - 🇳🇱 NL-1 | 8EB
+  - 🇹🇼 TW-1 | 8EB
   - 🇺🇸 US-1 | 8EB
+  - 🇫🇷 FR-1 | 8EB
   - 🇺🇸 US-2 | 8EB
+  - 🇹🇭 TH-2 | 8EB
   - 🇺🇸 US-3 | 8EB
   - 🇺🇸 US-4 | 8EB
   - 🇺🇸 US-5 | 8EB
-  - 🇸🇪 SE-1 | 8EB
-  - 🇳🇱 NL-1 | 8EB
-  - 🇳🇱 NL-2 | 8EB
-  - 🇳🇱 NL-3 | 8EB
-  - 🇩🇪 DE-1 | 8EB
-  - 🇩🇪 DE-2 | 8EB
-  - 🇩🇪 DE-3 | 8EB
-  - 🇩🇪 DE-4 | 8EB
-  - 🇩🇪 DE-5 | 8EB
-  - 🇩🇪 DE-6 | 8EB
-  - 🇩🇪 DE-7 | 8EB
-  - 🇩🇪 DE-8 | 8EB
-  - 🇩🇪 DE-9 | 8EB
-  - 🇩🇪 DE-10 | 8EB
-  - 🇩🇪 DE-11 | 8EB
-  - 🇩🇪 DE-12 | 8EB
-  - 🇩🇪 DE-13 | 8EB
-  - 🇩🇪 DE-14 | 8EB
-  - 🇨🇭 CH-1 | 8EB
-  - 🇨🇭 CH-2 | 8EB
-  - 🇧🇪 BE-1 | 8EB
+  - 🇹🇭 TH-3 | 8EB
   - 🇺🇸 US-6 | 8EB
-  - 🇺🇸 US-7 | 8EB
-  - 🇺🇸 US-8 | 8EB
-  - 🇺🇸 US-9 | 8EB
-  - 🇺🇸 US-10 | 8EB
-  - 🇺🇸 US-11 | 8EB
-  - 🇺🇸 US-12 | 8EB
-  - 🇺🇸 US-13 | 8EB
-  - 🇺🇸 US-14 | 8EB
-  - 🇺🇸 US-15 | 8EB
-  - 🇺🇸 US-16 | 8EB
-  - 🇺🇸 US-17 | 8EB
-  - 🇺🇸 US-18 | 8EB
-  - 🇺🇸 US-19 | 8EB
-  - 🇺🇸 US-20 | 8EB
-  - 🇺🇸 US-21 | 8EB
-  - 🇺🇸 US-22 | 8EB
-  - 🇺🇸 US-23 | 8EB
-  - 🇺🇸 US-24 | 8EB
-  - 🇺🇸 US-25 | 8EB
-  - 🇺🇸 US-26 | 8EB
-  - 🇺🇸 US-27 | 8EB
-  - 🇺🇸 US-28 | 8EB
-  - 🇺🇸 US-29 | 8EB
-  - 🇺🇸 US-30 | 8EB
-  - 🇺🇸 US-31 | 8EB
-  - 🇺🇸 US-32 | 8EB
-  - 🇺🇸 US-33 | 8EB
-  - 🇺🇸 US-34 | 8EB
-  - 🇺🇸 US-35 | 8EB
-  - 🇸🇬 SG-1 | 8EB
-  - 🇸🇬 SG-2 | 8EB
-  - 🇸🇪 SE-2 | 8EB
-  - 🇸🇪 SE-3 | 8EB
   - 🇵🇭 PH-1 | 8EB
+  - 🇳🇱 NL-2 | 8EB
+  - 🇵🇭 PH-2 | 8EB
+  - 🇹🇭 TH-4 | 8EB
+  - 🇩🇪 DE-1 | 8EB
+  - 🇺🇸 US-7 | 8EB
+  - 🇹🇭 TH-5 | 8EB
+  - 🇳🇱 NL-3 | 8EB
+  - 🇸🇬 SG-1 | 8EB
+  - 🇸🇪 SE-1 | 8EB
+  - 🇮🇩 ID-1 | 8EB
+  - 🇮🇱 IL-1 | 8EB
   - 🇳🇱 NL-4 | 8EB
   - 🇳🇱 NL-5 | 8EB
-  - 🇲🇽 MX-1 | 8EB
-  - 🇬🇧 GB-1 | 8EB
-  - 🇬🇧 GB-2 | 8EB
-  - 🇬🇧 GB-3 | 8EB
-  - 🇬🇧 GB-4 | 8EB
-  - 🇬🇧 GB-5 | 8EB
-  - 🇬🇧 GB-6 | 8EB
-  - 🇬🇧 GB-7 | 8EB
-  - 🇬🇧 GB-8 | 8EB
-  - 🇬🇧 GB-9 | 8EB
-  - 🇪🇸 ES-1 | 8EB
-  - 🇪🇸 ES-2 | 8EB
-  - 🇪🇸 ES-3 | 8EB
-  - 🇪🇸 ES-4 | 8EB
-  - 🇪🇸 ES-5 | 8EB
-  - 🇪🇸 ES-6 | 8EB
-  - 🇪🇸 ES-7 | 8EB
-  - 🇪🇸 ES-8 | 8EB
-  - 🇪🇸 ES-9 | 8EB
-  - 🇪🇸 ES-10 | 8EB
-  - 🇪🇸 ES-11 | 8EB
-  - 🇩🇪 DE-15 | 8EB
-  - 🇩🇪 DE-16 | 8EB
-  - 🇩🇪 DE-17 | 8EB
-  - 🇩🇪 DE-18 | 8EB
-  - 🇩🇪 DE-19 | 8EB
-  - 🇩🇪 DE-20 | 8EB
-  - 🇩🇪 DE-21 | 8EB
-  - 🇩🇪 DE-22 | 8EB
-  - 🇩🇪 DE-23 | 8EB
-  - 🇩🇪 DE-24 | 8EB
-  - 🇩🇪 DE-25 | 8EB
-  - 🇩🇪 DE-26 | 8EB
-  - 🇩🇪 DE-27 | 8EB
-  - 🇨🇭 CH-3 | 8EB
-  - 🇨🇭 CH-4 | 8EB
-  - 🇨🇭 CH-5 | 8EB
-  - 🇨🇭 CH-6 | 8EB
-  - 🇨🇭 CH-7 | 8EB
-  - 🇨🇭 CH-8 | 8EB
+  - 🇺🇸 US-8 | 8EB
+  - 🇮🇩 ID-2 | 8EB
+  - 🇪🇪 EE-1 | 8EB
   - 🇨🇦 CA-1 | 8EB
+  - 🇺🇸 US-9 | 8EB
+  - 🇧🇪 BE-1 | 8EB
+  - 🇺🇸 US-10 | 8EB
+  - 🇩🇪 DE-2 | 8EB
+  - 🇹🇭 TH-6 | 8EB
+  - 🇺🇸 US-11 | 8EB
+  - 🇹🇭 TH-7 | 8EB
+  - 🇩🇪 DE-3 | 8EB
+  - 🇺🇸 US-12 | 8EB
+  - 🇸🇬 SG-2 | 8EB
+  - 🇷🇺 RU-1 | 8EB
+  - 🇻🇳 VN-1 | 8EB
+  - 🇹🇭 TH-8 | 8EB
+  - 🇮🇩 ID-3 | 8EB
+  - 🇩🇪 DE-4 | 8EB
+  - 🇺🇸 US-13 | 8EB
+  - 🇳🇱 NL-6 | 8EB
+  - 🇩🇪 DE-5 | 8EB
+  - 🇯🇵 JP-1 | 8EB
+  - 🇺🇸 US-14 | 8EB
+  - 🇺🇸 US-15 | 8EB
   - 🇨🇦 CA-2 | 8EB
-  - 🇨🇦 CA-3 | 8EB
-  - 🇨🇦 CA-4 | 8EB
-  - 🇨🇦 CA-5 | 8EB
-  - 🇨🇦 CA-6 | 8EB
-  - 🇨🇦 CA-7 | 8EB
-  - 🇨🇦 CA-8 | 8EB
+  - 🇯🇵 JP-2 | 8EB
+  - 🇵🇱 PL-1 | 8EB
+  - 🇭🇰 HK-2 | 8EB
+  - 🇩🇪 DE-6 | 8EB
+  - 🇳🇱 NL-7 | 8EB
+  - 🇲🇽 MX-1 | 8EB
+  - 🇩🇪 DE-7 | 8EB
+  - 🇷🇺 RU-2 | 8EB
 - name: 📦 9PB
   type: select
   proxies:
-  - 🇺🇳 UN-1 | 9PB
   - 🇺🇸 US-1 | 9PB
+  - 🇺🇸 US-2 | 9PB
   - 🇨🇦 CA-1 | 9PB
   - 🇭🇰 HK-1 | 9PB
   - 🇭🇰 HK-2 | 9PB
@@ -8956,7 +6167,6 @@ proxy-groups:
   - 🇸🇬 SG-7 | 9PB
   - 🇸🇬 SG-8 | 9PB
   - 🇸🇬 SG-9 | 9PB
-  - 🇺🇸 US-2 | 9PB
   - 🇺🇸 US-3 | 9PB
   - 🇺🇸 US-4 | 9PB
   - 🇺🇸 US-5 | 9PB
@@ -8965,6 +6175,7 @@ proxy-groups:
   - 🇺🇸 US-8 | 9PB
   - 🇺🇸 US-9 | 9PB
   - 🇺🇸 US-10 | 9PB
+  - 🇺🇸 US-11 | 9PB
   - 🇩🇪 DE-1 | 9PB
   - 🇩🇪 DE-2 | 9PB
   - 🇩🇪 DE-3 | 9PB
@@ -9010,7 +6221,6 @@ proxy-groups:
   - 🇵🇱 PL-7 | 9PB
   - 🇵🇱 PL-8 | 9PB
   - 🇵🇱 PL-9 | 9PB
-  - 🇺🇸 US-11 | 9PB
   - 🇺🇸 US-12 | 9PB
   - 🇺🇸 US-13 | 9PB
   - 🇺🇸 US-14 | 9PB
@@ -9019,6 +6229,7 @@ proxy-groups:
   - 🇺🇸 US-17 | 9PB
   - 🇺🇸 US-18 | 9PB
   - 🇺🇸 US-19 | 9PB
+  - 🇺🇸 US-20 | 9PB
   - 🇫🇷 FR-1 | 9PB
   - 🇫🇷 FR-2 | 9PB
   - 🇫🇷 FR-3 | 9PB
@@ -9265,205 +6476,20 @@ proxy-groups:
 - name: 📦 Lifetime
   type: select
   proxies:
-  - 🇦🇹 AT-1 | Lifetime
-  - 🇦🇺 AU-1 | Lifetime
-  - 🇧🇬 BG-1 | Lifetime
-  - 🇧🇪 BE-1 | Lifetime
-  - 🇧🇪 BE-2 | Lifetime
-  - 🇧🇪 BE-3 | Lifetime
-  - 🇧🇪 BE-4 | Lifetime
-  - 🇧🇪 BE-5 | Lifetime
-  - 🇧🇪 BE-6 | Lifetime
-  - 🇧🇪 BE-7 | Lifetime
-  - 🇧🇪 BE-8 | Lifetime
-  - 🇵🇱 PL-1 | Lifetime
   - 🇩🇪 DE-1 | Lifetime
   - 🇩🇪 DE-2 | Lifetime
-  - 🇩🇪 DE-3 | Lifetime
-  - 🇩🇪 DE-4 | Lifetime
-  - 🇩🇪 DE-5 | Lifetime
-  - 🇩🇪 DE-6 | Lifetime
-  - 🇩🇪 DE-7 | Lifetime
-  - 🇩🇪 DE-8 | Lifetime
-  - 🇩🇪 DE-9 | Lifetime
-  - 🇩🇪 DE-10 | Lifetime
-  - 🇩🇪 DE-11 | Lifetime
-  - 🇩🇪 DE-12 | Lifetime
-  - 🇩🇪 DE-13 | Lifetime
-  - 🇩🇪 DE-14 | Lifetime
-  - 🇩🇪 DE-15 | Lifetime
-  - 🇩🇪 DE-16 | Lifetime
-  - 🇩🇪 DE-17 | Lifetime
-  - 🇩🇪 DE-18 | Lifetime
-  - 🇩🇪 DE-19 | Lifetime
-  - 🇩🇪 DE-20 | Lifetime
-  - 🇩🇪 DE-21 | Lifetime
-  - 🇩🇪 DE-22 | Lifetime
-  - 🇩🇪 DE-23 | Lifetime
-  - 🇩🇪 DE-24 | Lifetime
-  - 🇩🇪 DE-25 | Lifetime
-  - 🇩🇪 DE-26 | Lifetime
-  - 🇩🇪 DE-27 | Lifetime
-  - 🇩🇪 DE-28 | Lifetime
-  - 🇩🇪 DE-29 | Lifetime
-  - 🇩🇪 DE-30 | Lifetime
-  - 🇩🇪 DE-31 | Lifetime
-  - 🇩🇪 DE-32 | Lifetime
-  - 🇩🇪 DE-33 | Lifetime
-  - 🇩🇪 DE-34 | Lifetime
-  - 🇩🇪 DE-35 | Lifetime
-  - 🇩🇪 DE-36 | Lifetime
-  - 🇩🇪 DE-37 | Lifetime
-  - 🇩🇪 DE-38 | Lifetime
-  - 🇩🇪 DE-39 | Lifetime
-  - 🇩🇪 DE-40 | Lifetime
-  - 🇩🇪 DE-41 | Lifetime
-  - 🇩🇪 DE-42 | Lifetime
-  - 🇩🇪 DE-43 | Lifetime
-  - 🇩🇪 DE-44 | Lifetime
-  - 🇩🇪 DE-45 | Lifetime
-  - 🇩🇪 DE-46 | Lifetime
-  - 🇩🇪 DE-47 | Lifetime
-  - 🇩🇪 DE-48 | Lifetime
-  - 🇩🇪 DE-49 | Lifetime
-  - 🇩🇪 DE-50 | Lifetime
-  - 🇩🇪 DE-51 | Lifetime
-  - 🇩🇪 DE-52 | Lifetime
-  - 🇩🇪 DE-53 | Lifetime
-  - 🇳🇱 NL-1 | Lifetime
-  - 🇳🇱 NL-2 | Lifetime
-  - 🇨🇦 CA-1 | Lifetime
-  - 🇨🇦 CA-2 | Lifetime
-  - 🇨🇦 CA-3 | Lifetime
-  - 🇨🇦 CA-4 | Lifetime
-  - 🇨🇦 CA-5 | Lifetime
-  - 🇨🇦 CA-6 | Lifetime
-  - 🇨🇦 CA-7 | Lifetime
-  - 🇨🇦 CA-8 | Lifetime
-  - 🇨🇦 CA-9 | Lifetime
-  - 🇨🇦 CA-10 | Lifetime
-  - 🇨🇦 CA-11 | Lifetime
-  - 🇨🇦 CA-12 | Lifetime
-  - 🇨🇦 CA-13 | Lifetime
-  - 🇨🇦 CA-14 | Lifetime
-  - 🇨🇦 CA-15 | Lifetime
-  - 🇨🇦 CA-16 | Lifetime
-  - 🇨🇦 CA-17 | Lifetime
-  - 🇨🇦 CA-18 | Lifetime
-  - 🇨🇦 CA-19 | Lifetime
-  - 🇨🇦 CA-20 | Lifetime
-  - 🇨🇦 CA-21 | Lifetime
-  - 🇨🇦 CA-22 | Lifetime
-  - 🇨🇦 CA-23 | Lifetime
-  - 🇨🇦 CA-24 | Lifetime
-  - 🇨🇦 CA-25 | Lifetime
-  - 🇨🇦 CA-26 | Lifetime
-  - 🇨🇦 CA-27 | Lifetime
-  - 🇨🇦 CA-28 | Lifetime
-  - 🇨🇦 CA-29 | Lifetime
-  - 🇨🇦 CA-30 | Lifetime
-  - 🇨🇦 CA-31 | Lifetime
-  - 🇨🇦 CA-32 | Lifetime
-  - 🇨🇦 CA-33 | Lifetime
-  - 🇨🇦 CA-34 | Lifetime
-  - 🇨🇦 CA-35 | Lifetime
-  - 🇨🇦 CA-36 | Lifetime
-  - 🇨🇦 CA-37 | Lifetime
-  - 🇨🇦 CA-38 | Lifetime
   - 🇺🇸 US-1 | Lifetime
   - 🇺🇸 US-2 | Lifetime
   - 🇺🇸 US-3 | Lifetime
-  - 🇺🇸 US-4 | Lifetime
-  - 🇺🇸 US-5 | Lifetime
-  - 🇺🇸 US-6 | Lifetime
-  - 🇺🇸 US-7 | Lifetime
-  - 🇺🇸 US-8 | Lifetime
-  - 🇺🇸 US-9 | Lifetime
-  - 🇺🇸 US-10 | Lifetime
-  - 🇺🇸 US-11 | Lifetime
-  - 🇺🇸 US-12 | Lifetime
-  - 🇺🇸 US-13 | Lifetime
-  - 🇺🇸 US-14 | Lifetime
-  - 🇺🇸 US-15 | Lifetime
-  - 🇺🇸 US-16 | Lifetime
-  - 🇺🇸 US-17 | Lifetime
-  - 🇺🇸 US-18 | Lifetime
-  - 🇺🇸 US-19 | Lifetime
-  - 🇺🇸 US-20 | Lifetime
-  - 🇺🇸 US-21 | Lifetime
-  - 🇺🇸 US-22 | Lifetime
-  - 🇺🇸 US-23 | Lifetime
-  - 🇺🇸 US-24 | Lifetime
-  - 🇺🇸 US-25 | Lifetime
-  - 🇺🇸 US-26 | Lifetime
-  - 🇺🇸 US-27 | Lifetime
-  - 🇺🇸 US-28 | Lifetime
-  - 🇺🇸 US-29 | Lifetime
-  - 🇺🇸 US-30 | Lifetime
-  - 🇺🇸 US-31 | Lifetime
-  - 🇺🇸 US-32 | Lifetime
-  - 🇺🇸 US-33 | Lifetime
-  - 🇺🇸 US-34 | Lifetime
-  - 🇺🇸 US-35 | Lifetime
-  - 🇺🇸 US-36 | Lifetime
-  - 🇺🇸 US-37 | Lifetime
-  - 🇳🇴 NO-1 | Lifetime
-  - 🇸🇪 SE-1 | Lifetime
-  - 🇸🇪 SE-2 | Lifetime
-  - 🇸🇪 SE-3 | Lifetime
-  - 🇸🇪 SE-4 | Lifetime
-  - 🇸🇪 SE-5 | Lifetime
-  - 🇨🇭 CH-1 | Lifetime
-  - 🇨🇭 CH-2 | Lifetime
-  - 🇨🇭 CH-3 | Lifetime
-  - 🇨🇭 CH-4 | Lifetime
-  - 🇹🇲 TM-1 | Lifetime
-  - 🇪🇸 ES-1 | Lifetime
-  - 🇪🇸 ES-2 | Lifetime
-  - 🇪🇸 ES-3 | Lifetime
-  - 🇪🇸 ES-4 | Lifetime
-  - 🇪🇸 ES-5 | Lifetime
-  - 🇪🇸 ES-6 | Lifetime
-  - 🇪🇸 ES-7 | Lifetime
-  - 🇪🇸 ES-8 | Lifetime
-  - 🇪🇸 ES-9 | Lifetime
-  - 🇪🇸 ES-10 | Lifetime
-  - 🇪🇸 ES-11 | Lifetime
-  - 🇪🇸 ES-12 | Lifetime
-  - 🇪🇸 ES-13 | Lifetime
-  - 🇸🇬 SG-1 | Lifetime
-  - 🇸🇬 SG-2 | Lifetime
-  - 🇳🇿 NZ-1 | Lifetime
-  - 🇮🇹 IT-1 | Lifetime
-  - 🇮🇹 IT-2 | Lifetime
-  - 🇮🇹 IT-3 | Lifetime
-  - 🇮🇹 IT-4 | Lifetime
-  - 🇮🇹 IT-5 | Lifetime
-  - 🇮🇹 IT-6 | Lifetime
-  - 🇮🇹 IT-7 | Lifetime
-  - 🇮🇹 IT-8 | Lifetime
-  - 🇮🇹 IT-9 | Lifetime
-  - 🇮🇹 IT-10 | Lifetime
-  - 🇮🇹 IT-11 | Lifetime
-  - 🇮🇹 IT-12 | Lifetime
-  - 🇮🇹 IT-13 | Lifetime
-  - 🇮🇹 IT-14 | Lifetime
-  - 🇮🇹 IT-15 | Lifetime
-  - 🇮🇹 IT-16 | Lifetime
-  - 🇮🇹 IT-17 | Lifetime
-  - 🇬🇧 GB-1 | Lifetime
-  - 🇬🇧 GB-2 | Lifetime
-  - 🇬🇧 GB-3 | Lifetime
-  - 🇬🇧 GB-4 | Lifetime
-  - 🇬🇧 GB-5 | Lifetime
-  - 🇬🇧 GB-6 | Lifetime
-  - 🇬🇧 GB-7 | Lifetime
-  - 🇬🇧 GB-8 | Lifetime
-  - 🇬🇧 GB-9 | Lifetime
   - 🇨🇳 CN-1 | Lifetime
   - 🇨🇳 CN-2 | Lifetime
   - 🇨🇳 CN-3 | Lifetime
   - 🇨🇳 CN-4 | Lifetime
+  - 🇨🇳 CN-5 | Lifetime
+  - 🇨🇳 CN-6 | Lifetime
+  - 🇨🇳 CN-7 | Lifetime
+  - 🇨🇳 CN-8 | Lifetime
+  - 🇨🇳 CN-9 | Lifetime
 - name: 📦 Sub3
   type: select
   proxies:
@@ -9498,7 +6524,7 @@ proxy-groups:
 - name: 📦 Filter
   type: select
   proxies:
-  - 🇭🇰 HK-1 | Filter
+  - 🇵🇱 PL-1 | 8EB
   - 🇭🇰 HK-2 | Filter
   - 🇭🇰 HK-3 | Filter
   - 🇭🇰 HK-4 | Filter
@@ -9525,10 +6551,10 @@ proxy-groups:
   - 🇮🇹 IT-2 | Filter
   - 🇮🇹 IT-3 | Filter
   - 🇮🇹 IT-4 | Filter
-  - 🇪🇸 ES-11 | 8EB
-  - 🇪🇸 ES-6 | 8EB
+  - 🇮🇹 IT-5 | Filter
+  - 🇮🇹 IT-6 | Filter
   - 🇮🇹 IT-7 | Filter
-  - 🇪🇸 ES-10 | 8EB
+  - 🇮🇹 IT-8 | Filter
   - 🇪🇸 ES-1 | Filter
   - 🇪🇸 ES-2 | Filter
   - 🇫🇷 FR-1 | Filter
@@ -9558,12 +6584,12 @@ proxy-groups:
   - 🇺🇸 US-8 | Mix
   - 🇷🇺 RU-2 | Mix
   - 🇧🇾 BY-1 | Mix
-  - 🇪🇸 ES-11 | 8EB
+  - 🇮🇹 IT-5 | Filter
   - 🇺🇸 US-9 | Mix
   - 🇬🇷 GR-1 | Mix
   - 🇩🇪 DE-1 | Mix
   - 🇪🇸 ES-2 | Filter
-  - 🇪🇸 ES-6 | 8EB
+  - 🇮🇹 IT-6 | Filter
   - 🇫🇷 FR-1 | Mix
   - 🇷🇺 RU-3 | Mix
   - 🇮🇱 IL-1 | Mix
@@ -9575,7 +6601,7 @@ proxy-groups:
   - 🇷🇺 RU-5 | Mix
   - 🇮🇹 IT-7 | Filter
   - 🇩🇪 DE-2 | Mix
-  - 🇪🇸 ES-10 | 8EB
+  - 🇮🇹 IT-8 | Filter
   - 🇺🇸 US-10 | Mix
   - 🇮🇱 IL-2 | Mix
   - 🇸🇪 SE-1 | Mix
