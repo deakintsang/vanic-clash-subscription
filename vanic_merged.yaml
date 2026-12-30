@@ -1,7 +1,7 @@
 # 合并 Vanic24/VPN 订阅（含 MIX）
 # 源: 8EB, 9PB, Lifetime, Sub3, Filter, MIX
-# 生成时间: 2026-12-30 06:13:53
-# 节点: 498 (去重前 498)  策略组: 8
+# 生成时间: 2026-12-30 23:27:11
+# 节点: 520 (去重前 520)  策略组: 8
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -11,30 +11,450 @@ ipv6: true
 external-controller: 127.0.0.1:9090
 proxies:
 - type: vless
-  name: 🇸🇬 SG-1 | 8EB
-  server: 129.150.32.12
-  port: 20499
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  name: 🇩🇪 DE-1 | 8EB
+  server: grs2.camellora1.ir
+  port: 80
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 129.150.32.12
-- type: vmess
-  name: 🇯🇵 JP-1 | 8EB
-  server: JP032008.ssgreen.org
+  network: tcp
+- type: ss
+  name: 🇩🇪 DE-2 | 8EB
+  server: 47.87.179.3
   port: 443
-  uuid: de50933c-63a5-481e-b098-da03d8f65545
-  alterId: 0
-  cipher: auto
-  network: ws
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- type: vless
+  name: 🇵🇱 PL-1 | 8EB
+  server: 217.60.33.103
+  port: 10443
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
   udp: true
   tls: true
-  ws-opts:
-    path: /wes
+  skip-cert-verify: false
+  servername: sirnichki.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: 4de271fe8843f745
+  network: xhttp
+  mode: auto
 - type: vless
+  name: 🇩🇪 DE-3 | 8EB
+  server: pnldir.connectads.ir
+  port: 2089
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ
+    short-id: f6a7b8c9
+  network: tcp
+- type: vless
+  name: 🇩🇪 DE-4 | 8EB
+  server: snaked.puffixhosting.com
+  port: 443
+  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: snaked.puffixhosting.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qRpy9J2wZb2OVN2pvQjb9msI7_1QlxlJjNspevRA_TE
+    short-id: 79280fb0f1a968a3
+  network: tcp
+- type: vless
+  name: 🇩🇪 DE-5 | 8EB
+  server: 178.17.49.207
+  port: 2096
+  uuid: 22d17908-8aa4-4d9f-9c06-658cbae52b28
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2riaCWjnC6m96hid0WcL9BG4vwzh8NoW_ps8CrVo1mo
+    short-id: 3649e084544949f1
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇵🇱 PL-2 | 8EB
+  server: 153.52.140.249
+  port: 10443
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: sirnichki.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: 4de271fe8843f745
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇵🇱 PL-3 | 8EB
+  server: 217.60.33.103
+  port: 9443
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: sirnichki.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: 4de271fe8843f745
+  network: tcp
+- type: vless
+  name: 🇬🇧 GB-1 | 8EB
+  server: 95.181.173.109
+  port: 443
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
+    short-id: 32393ff7e17c071e
+  network: xhttp
+- type: ss
+  name: 🇩🇪 DE-6 | 8EB
+  server: 47.87.184.48
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- type: vless
+  name: 🇬🇧 GB-2 | 8EB
+  server: media.lumenassets.top
+  port: 443
+  uuid: ce93f248-c943-497e-800d-670bdaf40366
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: media.lumenassets.top
+  client-fingerprint: firefox
+  network: xhttp
+  mode: auto
+- type: socks5
+  name: 🇵🇭 PH-1 | 8EB
+  server: 103.18.230.167
+  port: 42000
+  username: dXBudGk0bHo6MWl2cmVsNXU
+- type: socks5
+  name: 🇹🇭 TH-1 | 8EB
+  server: 151.246.108.99
+  port: 42000
+  username: aDg3NTI3ako6ZkFnRTJqcUs
+- type: vless
+  name: 🇩🇪 DE-7 | 8EB
+  server: 31.59.179.99
+  port: 8443
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: de1.seliora.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
+    short-id: 7f3a9c1e5b8d2460
+  network: tcp
+- type: vless
+  name: 🇩🇪 DE-8 | 8EB
+  server: pnldir.connectads.ir
+  port: 2054
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE
+    short-id: c3d4e5f6
+  network: tcp
+- type: vless
+  name: 🇫🇮 FI-1 | 8EB
+  server: 188.241.54.146
+  port: 20456
+  uuid: 6b2724c5-f87b-45d3-b357-39a592fc6f43
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: wagner-system.de
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: XpLGYdnTsetVfD8POkBkhcaH6SztjEYrBVEEh92ZFWo
+    short-id: bcf8470dcb59fbd4
+  network: xhttp
+  spx: /a5f1581b30402c8
+  mode: auto
+- type: socks5
+  name: 🇲🇽 MX-1 | 8EB
+  server: 72.57.228.87
+  port: 62000
+  username: VUJYaWNoMEs6VnZVQUZpMkU
+- type: vless
+  name: 🇩🇪 DE-9 | 8EB
+  server: img.lumenassets.top
+  port: 443
+  uuid: ce93f248-c943-497e-800d-670bdaf40366
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: img.lumenassets.top
+  client-fingerprint: firefox
+  network: xhttp
+  alpn:
+  - h2
+  - http/1.1
+  mode: auto
+- type: socks5
+  name: 🇸🇬 SG-1 | 8EB
+  server: 66.80.2.252
+  port: 62000
+  username: dXNlcmViN2Q6YzBhMzRh
+- type: vless
+  name: 🇷🇺 RU-1 | 8EB
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: edge
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  network: xhttp
+  spx: /
+  mode: packet-up
+  extra: '{"xmux":{"maxConnections":3},"xPaddingBytes":"100-500","scMaxBufferedPosts":10,"scMaxEachPostBytes":"500000-1000000","scMinPostsIntervalMs":"20-40"}'
+- type: vless
+  name: 🇷🇺 RU-2 | 8EB
+  server: 193.233.89.39
+  port: 443
+  uuid: 31cd4fca-b4bd-4434-871d-7832dc7f5482
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: biliberda.spectrus.space
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg
+    short-id: 0b51ddf12911312d
+  network: tcp
+- type: vless
+  name: 🇩🇪 DE-10 | 8EB
+  server: 178.214.109.32
+  port: 443
+  uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: s4z21lap4a.mail.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA
+    short-id: 0ed870f4132c246b
+  network: tcp
+  spx: /
+- type: socks5
   name: 🇺🇸 US-1 | 8EB
+  server: 216.132.114.27
+  port: 62000
+  username: Snp1ZmlKNjI6NzViUG9SY0I
+- type: ss
+  name: 🇩🇪 DE-11 | 8EB
+  server: 47.87.184.200
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- type: vless
+  name: 🇫🇮 FI-2 | 8EB
+  server: 65.109.209.69
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: s.vnexjet.ir
+  client-fingerprint: chrome
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-2 | 8EB
+  server: copy_az_channel_faragate.web3.ndjp.net
+  port: 443
+  uuid: 73c92711-93a4-42cc-8407-a294ca4e4aaf
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: mongodb.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU
+    short-id: db
+  network: xhttp
+  spx: /73c80484b94b8d4
+  mode: auto
+- type: vless
+  name: 🇩🇪 DE-12 | 8EB
+  server: 153.79.169.25
+  port: 443
+  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: reedstone.hobbybroken.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1W9MXdlL3Ory92us6G9seS6YQm5phvr8D3Sd971WgX4
+    short-id: 31f7598cb5fa3f93
+  network: tcp
+- type: vless
+  name: 🇳🇱 NL-1 | 8EB
+  server: gdd-uk.ok-habits.xyz
+  port: 443
+  uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: 1.1.1.1
+  client-fingerprint: hellofirefox_120
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  network: tcp
+- type: vless
+  name: 🇮🇹 IT-1 | 8EB
+  server: uk.soonteam.online
+  port: 443
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: mongodb.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+  network: xhttp
+  mode: auto
+  extra: '{"xPaddingBytes":"100-1000"}'
+- type: vless
+  name: 🇸🇬 SG-2 | 8EB
+  server: 67.159.52.109
+  port: 443
+  uuid: 317e2159-9b1e-40db-82b8-9e4b88c5b6e9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: img-e277ecda.edgestore.info
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1FTEvxd2f-dCyc0eumJ0nVhYihZwAbUgQ31-vo1qIz8
+    short-id: 1f001298492a984e
+  network: tcp
+- type: vless
+  name: 🇸🇬 SG-3 | 8EB
+  server: img-e277ecda.edgestore.info
+  port: 443
+  uuid: 317e2159-9b1e-40db-82b8-9e4b88c5b6e9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: img-e277ecda.edgestore.info
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1FTEvxd2f-dCyc0eumJ0nVhYihZwAbUgQ31-vo1qIz8
+    short-id: 1f001298492a984e
+  network: tcp
+- type: vless
+  name: 🇵🇱 PL-4 | 8EB
+  server: 135.126.114.57
+  port: 9443
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: sirnichki.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+  network: tcp
+  spx: /
+- type: socks5
+  name: 🇯🇵 JP-1 | 8EB
+  server: 103.248.150.166
+  port: 42000
+  username: eDBkTTFkVHc6WldDZEMzQzE
+- type: socks5
+  name: 🇯🇵 JP-2 | 8EB
+  server: 103.248.150.238
+  port: 42000
+  username: dEI0dk43cVA6SjVyTTJ4TDk
+- type: vless
+  name: 🇷🇺 RU-3 | 8EB
+  server: 95.129.236.176
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: cdn.playremote.stream
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+  alpn:
+  - http/1.1
+- type: socks5
+  name: 🇹🇭 TH-2 | 8EB
+  server: 103.14.164.202
+  port: 42000
+  username: cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA
+- type: vless
+  name: 🇺🇸 US-3 | 8EB
+  server: us.soonteam.online
+  port: 443
+  uuid: 73c92711-93a4-42cc-8407-a294ca4e4aaf
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: mongodb.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU
+    short-id: db
+  network: xhttp
+  spx: /73c80484b94b8d4
+  mode: auto
+  extra: '{"mode":"auto","xPaddingBytes":"100-1000"}'
+- type: vless
+  name: 🇬🇧 GB-3 | 8EB
   server: 178.20.46.61
   port: 2053
   uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
@@ -49,382 +469,7 @@ proxies:
     short-id: be6f7f3b9e3a816c
   network: tcp
 - type: vless
-  name: 🇩🇪 DE-1 | 8EB
-  server: 87.120.92.186
-  port: 2087
-  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: maps.blog-forme.ru
-  client-fingerprint: edge
-  reality-opts:
-    public-key: mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY
-    short-id: 3258252d44113e23
-  network: xhttp
-  mode: auto
-  extra: '{"xmux":{"cMaxReuseTimes":0,"hKeepAlivePeriod":0,"hMaxRequestTimes":"1800-3000","hMaxReusableSecs":"10800-14400","maxConcurrency":"16-32"}}'
-- type: vless
-  name: 🇵🇱 PL-1 | 8EB
-  server: 179.253.95.188
-  port: 2053
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
-  network: xhttp
-  alpn:
-  - h2
-  mode: auto
-- type: vless
-  name: 🇯🇵 JP-2 | 8EB
-  server: 190.93.245.102
-  port: 443
-  uuid: 448315de-a8f9-40f1-af49-d62237101c32
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: s4.subs.ccwu.cc
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: s4.subs.ccwu.cc
-- type: vless
-  name: 🇯🇵 JP-3 | 8EB
-  server: 190.93.244.121
-  port: 443
-  uuid: 448315de-a8f9-40f1-af49-d62237101c32
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: s4.subs.ccwu.cc
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: s4.subs.ccwu.cc
-- type: vless
-  name: 🇩🇪 DE-2 | 8EB
-  server: 64.188.91.137
-  port: 36443
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: plpl4354.skiki.pro
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
-    short-id: e0209def94ae5fa0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: pl11grpc1212aa410b
-  serviceName: pl11grpc1212aa410b
-  mode: gun
-- type: vless
-  name: 🇩🇪 DE-3 | 8EB
-  server: 64.188.91.137
-  port: 36443
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: nlne57.skiki.pro
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DaC3Kt07WNn8M7WRvTGptRbC2O2XfsTavFOkv6rB3D8
-    short-id: c8e26d0e14f37e82
-  network: grpc
-  grpc-opts:
-    grpc-service-name: neth3grpc128590114c
-  serviceName: neth3grpc128590114c
-  mode: gun
-- type: vmess
-  name: 🇺🇸 US-2 | 8EB
-  server: ghus22.westmgreen.com
-  port: 443
-  uuid: 71fe2919-6218-451b-9f64-4931d8a12d92
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-- type: vless
-  name: 🇹🇼 TW-1 | 8EB
-  server: 35.229.169.241
-  port: 443
-  uuid: 027a77be-3507-48c5-bf61-ff4c38cdb5e0
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: www.intel.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE
-    short-id: 4f7bc5f8990f34c1
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-3 | 8EB
-  server: ghus20.westmgreen.com
-  port: 443
-  uuid: 71fe2919-6218-451b-9f64-4931d8a12d92
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-- type: vmess
-  name: 🇲🇽 MX-1 | 8EB
-  server: ghus15.westmgreen.com
-  port: 443
-  uuid: 40a86ab1-d033-40b1-b28b-129a573eb56d
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ghus15.westmgreen.com
-  servername: ghus15.westmgreen.com
-- type: vless
-  name: 🇷🇴 RO-1 | 8EB
-  server: 187.54.9.125
-  port: 8443
-  uuid: 8045f409-8bee-4719-9ca0-724d851628a3
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: ro.static-s3.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg
-    short-id: 1fc0086b06f0c819
-  network: xhttp
-  spx: /
-  mode: auto
-  extra: '{"xmux":{"cMaxReuseTimes":"64-128","maxConcurrency":"16-32","hKeepAlivePeriod":0,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000"},"noSSEHeader":false,"noGRPCHeader":false,"xPaddingBytes":"100-1000"}'
-- type: vless
-  name: 🇩🇪 DE-4 | 8EB
-  server: 64.188.91.137
-  port: 37443
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: plpl4354.skiki.pro
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
-    short-id: e0209def94ae5fa0
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇵🇱 PL-2 | 8EB
-  server: 135.126.114.57
-  port: 9443
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  network: tcp
-  spx: /
-- type: vless
-  name: 🇵🇱 PL-3 | 8EB
-  server: 45.194.66.124
-  port: 9443
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  network: tcp
-  spx: /
-- type: vless
-  name: 🇵🇱 PL-4 | 8EB
-  server: 179.253.95.160
-  port: 2053
-  uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
-  network: xhttp
-  alpn:
-  - h2
-  mode: auto
-- type: vless
-  name: 🇺🇸 US-4 | 8EB
-  server: tool.toolfable.com
-  port: 443
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: tool.toolfable.com
-  network: ws
-  ws-opts:
-    path: /70079ed6b1a3
-    headers:
-      Host: tool.toolfable.com
-  alpn:
-  - http/1.1
-- type: vless
-  name: 🇵🇱 PL-5 | 8EB
-  server: 135.126.114.57
-  port: 10443
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇵🇱 PL-6 | 8EB
-  server: 45.194.66.124
-  port: 10443
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇵🇱 PL-7 | 8EB
-  server: 45.194.66.117
-  port: 9443
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: 4de271fe8843f745
-  network: tcp
-  spx: /
-- type: vless
-  name: 🇺🇸 US-5 | 8EB
-  server: 157.254.25.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
-- type: vless
-  name: 🇵🇱 PL-8 | 8EB
-  server: 45.194.66.117
-  port: 10443
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: 4de271fe8843f745
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇵🇱 PL-9 | 8EB
-  server: 179.253.95.179
-  port: 2053
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
-  network: xhttp
-  alpn:
-  - h2
-  mode: auto
-- type: vless
-  name: 🇵🇱 PL-10 | 8EB
-  server: 45.194.66.124
-  port: 9443
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  network: tcp
-- type: vless
-  name: 🇺🇸 US-6 | 8EB
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  skip-cert-verify: false
-  servername: prem.pythoncdn.com
-  network: tcp
-- type: vless
-  name: 🇵🇱 PL-11 | 8EB
-  server: 45.198.0.90
-  port: 10443
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: sirnichki.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇳🇱 NL-1 | 8EB
+  name: 🇳🇱 NL-2 | 8EB
   server: 143.203.216.2
   port: 8443
   uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
@@ -439,258 +484,491 @@ proxies:
     short-id: ddb96e4b4dc953d5
   network: tcp
 - type: vless
-  name: 🇺🇸 US-7 | 8EB
-  server: tool.toolfable.com
-  port: 443
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  name: 🇩🇪 DE-13 | 8EB
+  server: 95.85.232.84
+  port: 2096
+  uuid: 22d17908-8aa4-4d9f-9c06-658cbae52b28
   udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: tool.toolfable.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /70079ed6b1a3
-    headers:
-      Host: tool.toolfable.com
-  alpn:
-  - http/1.1
-- type: vless
-  name: 🇵🇱 PL-12 | 8EB
-  server: 179.253.95.160
-  port: 2053
-  uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: streamlive.portal-guard.com
-  client-fingerprint: firefox
-  network: xhttp
-  mode: auto
-- type: vless
-  name: 🇸🇬 SG-2 | 8EB
-  server: 129.150.32.12
-  port: 20499
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 129.150.32.12
-- type: socks5
-  name: 🇹🇭 TH-1 | 8EB
-  server: 82.47.152.174
-  port: 42000
-  username: dXNlckxqVkI6S3M0SWFiNDM
-- type: vmess
-  name: 🇮🇹 IT-1 | 8EB
-  server: 185.164.175.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: socks5
-  name: 🇹🇭 TH-2 | 8EB
-  server: 103.13.213.185
-  port: 42000
-  username: dXNlcmNkN2I6N2IyOTU4
-- type: socks5
-  name: 🇭🇰 HK-1 | 8EB
-  server: 47.242.19.215
-  port: 8899
-  username: YWRtaW46YWRtaW4
-- type: vless
-  name: 🇳🇱 NL-2 | 8EB
-  server: 79.182.39.16
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-  serviceName: 5b79e8a94241
-  mode: gun
-- type: vmess
-  name: 🇺🇸 US-8 | 8EB
-  server: ghus22.westmgreen.com
-  port: 443
-  uuid: 4e904a24-3ccb-459f-b8ab-9643e643f65b
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ghus22.westmgreen.com
-  servername: ghus22.westmgreen.com
-- type: vmess
-  name: 🇯🇵 JP-4 | 8EB
-  server: JP032011.ssgreen.org
-  port: 443
-  uuid: 277eda05-f15c-4f0c-acd3-2713c0ccb6b9
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-    headers:
-      Host: JP032011.ssgreen.org
-  servername: JP032011.ssgreen.org
-- type: vmess
-  name: 🇺🇸 US-9 | 8EB
-  server: ghus15.westmgreen.com
-  port: 443
-  uuid: 7b124822-632e-4829-ae29-3ea9748760e8
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ghus15.westmgreen.com
-  servername: ghus15.westmgreen.com
-- type: vmess
-  name: 🇯🇵 JP-5 | 8EB
-  server: JP032008.ssgreen.org
-  port: 443
-  uuid: af8b58ab-88b8-4c89-827a-9c3ff2bf1174
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-    headers:
-      Host: JP032008.ssgreen.org
-  servername: JP032008.ssgreen.org
-- type: ss
-  name: 🇺🇸 US-10 | 8EB
-  server: 107.174.178.50
-  port: 10097
-  cipher: aes-128-gcm
-  password: ZsOwi5sMJs5uESF9vvB1lVr
-  udp: true
-- type: vless
-  name: 🇹🇼 TW-2 | 8EB
-  server: 35.236.181.93
-  port: 443
-  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
-  udp: true
-  flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: false
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
-    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
-    short-id: af7c64
-  network: tcp
-- type: socks5
-  name: 🇮🇩 ID-1 | 8EB
-  server: 202.155.99.119
-  port: 62000
-  username: Z2ViSFRMRjY6QVBKN1JtWTk
+    public-key: 2riaCWjnC6m96hid0WcL9BG4vwzh8NoW_ps8CrVo1mo
+    short-id: 3649e084544949f1
+  network: xhttp
+  mode: auto
 - type: vless
-  name: 🇯🇵 JP-6 | 8EB
-  server: 154.36.159.95
-  port: 52724
-  uuid: cf1bfad8-6f92-4dcd-a819-82dc75cf92c3
+  name: 🇷🇺 RU-4 | 8EB
+  server: 179.254.174.154
+  port: 9471
+  uuid: e619af60-043e-4636-878e-0add35e36791
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: dzen.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik
+    short-id: 7062de7476118c96
+  network: xhttp
+  spx: /
+  mode: auto
+- type: vless
+  name: 🇫🇮 FI-3 | 8EB
+  server: fina.amanservice.online
+  port: 443
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
   udp: true
   flow: xtls-rprx-vision
   tls: true
   skip-cert-verify: false
-  servername: www.yahoo.co.jp
+  servername: fina.amanservice.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: k16dvNMhghjEQUOxqFhNctjGuk3U6vM_0crE5SyiAkw
+  network: tcp
+- type: vless
+  name: 🇪🇪 EE-1 | 8EB
+  server: 31.77.30.239
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: ee1.relayhub.icu
+  client-fingerprint: chrome
+  network: xhttp
+  alpn:
+  - h2
+  - http/1.1
+  mode: packet-up
+- type: vless
+  name: 🇩🇪 DE-14 | 8EB
+  server: de1.seliora.ru
+  port: 8443
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: de1.seliora.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
+    short-id: 7f3a9c1e5b8d2460
+  network: tcp
+- type: vless
+  name: 🇳🇱 NL-3 | 8EB
+  server: 45.94.36.172
+  port: 443
+  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: mapleloom.hobbybroken.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eHbmVR1a7PBEAB9W56Jq3h2nbepIOgywLtaOjr5jFTo
+    short-id: 7169f50d8f4671fa
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-4 | 8EB
+  server: joyfuller-altruists.quick-cdn.net
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: joyfuller-altruists.quick-cdn.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: joyfuller-altruists.quick-cdn.net
+- type: vless
+  name: 🇺🇸 US-5 | 8EB
+  server: ridding-dreary.video-streams.org
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: ridding-dreary.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ridding-dreary.video-streams.org
+- type: vless
+  name: 🇺🇸 US-6 | 8EB
+  server: noggin-gripe.sports-streams.org
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.gr-cdn.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: sBubylQUwnzKKiIH90-SyTPtrbKEGLE4Aq5zHCB-Q2A
-    short-id: 72655a43f443a63f
-  network: tcp
-- type: vmess
-  name: 🇺🇸 US-11 | 8EB
-  server: ghus15.westmgreen.com
-  port: 443
-  uuid: 36a46755-2336-464f-8d9a-463cb6470f01
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-- type: socks5
-  name: 🇰🇷 KR-1 | 8EB
-  server: 183.106.215.208
-  port: 1080
-  username: Og
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
 - type: vless
-  name: 🇸🇬 SG-3 | 8EB
-  server: 129.150.32.12
-  port: 20499
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-- type: vmess
-  name: 🇺🇸 US-12 | 8EB
-  server: ghus06.westmgreen.com
+  name: 🇹🇷 TR-1 | 8EB
+  server: movie-alleluias.freevideochats.org
   port: 443
-  uuid: 40a86ab1-d033-40b1-b28b-129a573eb56d
-  alterId: 0
-  cipher: auto
-  network: ws
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
   udp: true
   tls: true
-  ws-opts:
-    path: /wes
-- type: vmess
-  name: 🇺🇸 US-13 | 8EB
-  server: ghus30.westmgreen.com
-  port: 443
-  uuid: 71fe2919-6218-451b-9f64-4931d8a12d92
-  alterId: 0
-  cipher: auto
-  network: ws
-  udp: true
-  tls: true
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ghus30.westmgreen.com
-  servername: ghus30.westmgreen.com
-- type: trojan
-  name: 🇨🇦 CA-1 | 8EB
-  server: 104.19.174.68
-  port: 443
-  password: d0298536-d670-4045-bbb1-ddd5ea68683e
   skip-cert-verify: false
-  security: tls
-  servername: azadnet-5vk.pages.dev
-  client-fingerprint: randomized
+  servername: cdn2.worldoftanks.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇺🇸 US-7 | 8EB
+  server: 162.216.231.21
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.gr-cdn.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇺🇸 US-8 [ipv6] | 8EB
+  server: 2a03:90c0:32:1::4bd
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.gr-cdn.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇹🇷 TR-2 | 8EB
+  server: 213.156.152.105
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: cdn2.worldoftanks.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇹🇷 TR-3 [ipv6] | 8EB
+  server: 2a03:90c0:162:1::2bf
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: cdn2.worldoftanks.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇺🇸 US-9 | 8EB
+  server: hostelers-vocatives.freevideochats.org
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: play.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇹🇷 TR-4 | 8EB
+  server: sawyers-debrief.sports-streams.org
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: rss.worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-10 | 8EB
+  server: 82.97.206.123
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: play.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-11 [ipv6] | 8EB
+  server: 2a03:90c0:382:1::25c
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: play.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇹🇷 TR-5 | 8EB
+  server: 87.120.106.173
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: rss.worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇹🇷 TR-6 [ipv6] | 8EB
+  server: 2a03:90c0:162:1::117
+  port: 443
+  uuid: cb78eea7-1645-46ac-b879-74083fbe9f03
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: rss.worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-12 | 8EB
+  server: joyfuller-altruists.quick-cdn.net
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: joyfuller-altruists.quick-cdn.net
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan
+    path: /ws
     headers:
-      Host: azadnet-5vk.pages.dev
+      Host: joyfuller-altruists.quick-cdn.net
+- type: vless
+  name: 🇺🇸 US-13 | 8EB
+  server: ridding-dreary.video-streams.org
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: ridding-dreary.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ridding-dreary.video-streams.org
+- type: vless
+  name: 🇺🇸 US-14 | 8EB
+  server: noggin-gripe.sports-streams.org
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: game.worldoftanks.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇹🇷 TR-7 | 8EB
+  server: movie-alleluias.freevideochats.org
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.samsung.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇺🇸 US-15 | 8EB
+  server: 162.216.231.21
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: game.worldoftanks.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇺🇸 US-16 [ipv6] | 8EB
+  server: 2a03:90c0:32:1::4bd
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: game.worldoftanks.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇹🇷 TR-8 | 8EB
+  server: 213.156.152.105
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.samsung.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇹🇷 TR-9 [ipv6] | 8EB
+  server: 2a03:90c0:162:1::2bf
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  servername: www.samsung.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+  network: xhttp
+  mode: auto
+- type: vless
+  name: 🇺🇸 US-17 | 8EB
+  server: hostelers-vocatives.freevideochats.org
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇹🇷 TR-10 | 8EB
+  server: sawyers-debrief.sports-streams.org
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: eslfast.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-18 | 8EB
+  server: 82.97.206.123
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇺🇸 US-19 [ipv6] | 8EB
+  server: 2a03:90c0:382:1::25c
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇹🇷 TR-11 | 8EB
+  server: 87.120.106.173
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: eslfast.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
+- type: vless
+  name: 🇹🇷 TR-12 [ipv6] | 8EB
+  server: 2a03:90c0:162:1::117
+  port: 443
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  skip-cert-verify: false
+  servername: eslfast.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  network: tcp
 - type: vless
   name: 🇺🇸 US-1 | 9PB
   server: 96s9mbo1e.cloudflare.182682.xyz
@@ -5753,57 +6031,79 @@ proxy-groups:
 - name: ⚡️ 全自动测速
   type: url-test
   proxies:
-  - 🇸🇬 SG-1 | 8EB
-  - 🇯🇵 JP-1 | 8EB
-  - 🇺🇸 US-1 | 8EB
   - 🇩🇪 DE-1 | 8EB
-  - 🇵🇱 PL-1 | 8EB
-  - 🇯🇵 JP-2 | 8EB
-  - 🇯🇵 JP-3 | 8EB
   - 🇩🇪 DE-2 | 8EB
+  - 🇵🇱 PL-1 | 8EB
   - 🇩🇪 DE-3 | 8EB
-  - 🇺🇸 US-2 | 8EB
-  - 🇹🇼 TW-1 | 8EB
-  - 🇺🇸 US-3 | 8EB
-  - 🇲🇽 MX-1 | 8EB
-  - 🇷🇴 RO-1 | 8EB
   - 🇩🇪 DE-4 | 8EB
+  - 🇩🇪 DE-5 | 8EB
   - 🇵🇱 PL-2 | 8EB
   - 🇵🇱 PL-3 | 8EB
-  - 🇵🇱 PL-4 | 8EB
-  - 🇺🇸 US-4 | 8EB
-  - 🇵🇱 PL-5 | 8EB
-  - 🇵🇱 PL-6 | 8EB
-  - 🇵🇱 PL-7 | 8EB
-  - 🇺🇸 US-5 | 8EB
-  - 🇵🇱 PL-8 | 8EB
-  - 🇵🇱 PL-9 | 8EB
-  - 🇵🇱 PL-10 | 8EB
-  - 🇺🇸 US-6 | 8EB
-  - 🇵🇱 PL-11 | 8EB
-  - 🇳🇱 NL-1 | 8EB
-  - 🇺🇸 US-7 | 8EB
-  - 🇵🇱 PL-12 | 8EB
-  - 🇸🇬 SG-2 | 8EB
+  - 🇬🇧 GB-1 | 8EB
+  - 🇩🇪 DE-6 | 8EB
+  - 🇬🇧 GB-2 | 8EB
+  - 🇵🇭 PH-1 | 8EB
   - 🇹🇭 TH-1 | 8EB
+  - 🇩🇪 DE-7 | 8EB
+  - 🇩🇪 DE-8 | 8EB
+  - 🇫🇮 FI-1 | 8EB
+  - 🇲🇽 MX-1 | 8EB
+  - 🇩🇪 DE-9 | 8EB
+  - 🇸🇬 SG-1 | 8EB
+  - 🇷🇺 RU-1 | 8EB
+  - 🇷🇺 RU-2 | 8EB
+  - 🇩🇪 DE-10 | 8EB
+  - 🇺🇸 US-1 | 8EB
+  - 🇩🇪 DE-11 | 8EB
+  - 🇫🇮 FI-2 | 8EB
+  - 🇺🇸 US-2 | 8EB
+  - 🇩🇪 DE-12 | 8EB
+  - 🇳🇱 NL-1 | 8EB
   - 🇮🇹 IT-1 | 8EB
-  - 🇹🇭 TH-2 | 8EB
-  - 🇭🇰 HK-1 | 8EB
-  - 🇳🇱 NL-2 | 8EB
-  - 🇺🇸 US-8 | 8EB
-  - 🇯🇵 JP-4 | 8EB
-  - 🇺🇸 US-9 | 8EB
-  - 🇯🇵 JP-5 | 8EB
-  - 🇺🇸 US-10 | 8EB
-  - 🇹🇼 TW-2 | 8EB
-  - 🇮🇩 ID-1 | 8EB
-  - 🇯🇵 JP-6 | 8EB
-  - 🇺🇸 US-11 | 8EB
-  - 🇰🇷 KR-1 | 8EB
+  - 🇸🇬 SG-2 | 8EB
   - 🇸🇬 SG-3 | 8EB
+  - 🇵🇱 PL-4 | 8EB
+  - 🇯🇵 JP-1 | 8EB
+  - 🇯🇵 JP-2 | 8EB
+  - 🇷🇺 RU-3 | 8EB
+  - 🇹🇭 TH-2 | 8EB
+  - 🇺🇸 US-3 | 8EB
+  - 🇬🇧 GB-3 | 8EB
+  - 🇳🇱 NL-2 | 8EB
+  - 🇩🇪 DE-13 | 8EB
+  - 🇷🇺 RU-4 | 8EB
+  - 🇫🇮 FI-3 | 8EB
+  - 🇪🇪 EE-1 | 8EB
+  - 🇩🇪 DE-14 | 8EB
+  - 🇳🇱 NL-3 | 8EB
+  - 🇺🇸 US-4 | 8EB
+  - 🇺🇸 US-5 | 8EB
+  - 🇺🇸 US-6 | 8EB
+  - 🇹🇷 TR-1 | 8EB
+  - 🇺🇸 US-7 | 8EB
+  - 🇺🇸 US-8 [ipv6] | 8EB
+  - 🇹🇷 TR-2 | 8EB
+  - 🇹🇷 TR-3 [ipv6] | 8EB
+  - 🇺🇸 US-9 | 8EB
+  - 🇹🇷 TR-4 | 8EB
+  - 🇺🇸 US-10 | 8EB
+  - 🇺🇸 US-11 [ipv6] | 8EB
+  - 🇹🇷 TR-5 | 8EB
+  - 🇹🇷 TR-6 [ipv6] | 8EB
   - 🇺🇸 US-12 | 8EB
   - 🇺🇸 US-13 | 8EB
-  - 🇨🇦 CA-1 | 8EB
+  - 🇺🇸 US-14 | 8EB
+  - 🇹🇷 TR-7 | 8EB
+  - 🇺🇸 US-15 | 8EB
+  - 🇺🇸 US-16 [ipv6] | 8EB
+  - 🇹🇷 TR-8 | 8EB
+  - 🇹🇷 TR-9 [ipv6] | 8EB
+  - 🇺🇸 US-17 | 8EB
+  - 🇹🇷 TR-10 | 8EB
+  - 🇺🇸 US-18 | 8EB
+  - 🇺🇸 US-19 [ipv6] | 8EB
+  - 🇹🇷 TR-11 | 8EB
+  - 🇹🇷 TR-12 [ipv6] | 8EB
   - 🇺🇸 US-1 | 9PB
   - 🇺🇸 US-2 | 9PB
   - 🇨🇦 CA-1 | 9PB
@@ -6257,57 +6557,79 @@ proxy-groups:
 - name: 📦 8EB
   type: select
   proxies:
-  - 🇸🇬 SG-1 | 8EB
-  - 🇯🇵 JP-1 | 8EB
-  - 🇺🇸 US-1 | 8EB
   - 🇩🇪 DE-1 | 8EB
-  - 🇵🇱 PL-1 | 8EB
-  - 🇯🇵 JP-2 | 8EB
-  - 🇯🇵 JP-3 | 8EB
   - 🇩🇪 DE-2 | 8EB
+  - 🇵🇱 PL-1 | 8EB
   - 🇩🇪 DE-3 | 8EB
-  - 🇺🇸 US-2 | 8EB
-  - 🇹🇼 TW-1 | 8EB
-  - 🇺🇸 US-3 | 8EB
-  - 🇲🇽 MX-1 | 8EB
-  - 🇷🇴 RO-1 | 8EB
   - 🇩🇪 DE-4 | 8EB
+  - 🇩🇪 DE-5 | 8EB
   - 🇵🇱 PL-2 | 8EB
   - 🇵🇱 PL-3 | 8EB
-  - 🇵🇱 PL-4 | 8EB
-  - 🇺🇸 US-4 | 8EB
-  - 🇵🇱 PL-5 | 8EB
-  - 🇵🇱 PL-6 | 8EB
-  - 🇵🇱 PL-7 | 8EB
-  - 🇺🇸 US-5 | 8EB
-  - 🇵🇱 PL-8 | 8EB
-  - 🇵🇱 PL-9 | 8EB
-  - 🇵🇱 PL-10 | 8EB
-  - 🇺🇸 US-6 | 8EB
-  - 🇵🇱 PL-11 | 8EB
-  - 🇳🇱 NL-1 | 8EB
-  - 🇺🇸 US-7 | 8EB
-  - 🇵🇱 PL-12 | 8EB
-  - 🇸🇬 SG-2 | 8EB
+  - 🇬🇧 GB-1 | 8EB
+  - 🇩🇪 DE-6 | 8EB
+  - 🇬🇧 GB-2 | 8EB
+  - 🇵🇭 PH-1 | 8EB
   - 🇹🇭 TH-1 | 8EB
+  - 🇩🇪 DE-7 | 8EB
+  - 🇩🇪 DE-8 | 8EB
+  - 🇫🇮 FI-1 | 8EB
+  - 🇲🇽 MX-1 | 8EB
+  - 🇩🇪 DE-9 | 8EB
+  - 🇸🇬 SG-1 | 8EB
+  - 🇷🇺 RU-1 | 8EB
+  - 🇷🇺 RU-2 | 8EB
+  - 🇩🇪 DE-10 | 8EB
+  - 🇺🇸 US-1 | 8EB
+  - 🇩🇪 DE-11 | 8EB
+  - 🇫🇮 FI-2 | 8EB
+  - 🇺🇸 US-2 | 8EB
+  - 🇩🇪 DE-12 | 8EB
+  - 🇳🇱 NL-1 | 8EB
   - 🇮🇹 IT-1 | 8EB
-  - 🇹🇭 TH-2 | 8EB
-  - 🇭🇰 HK-1 | 8EB
-  - 🇳🇱 NL-2 | 8EB
-  - 🇺🇸 US-8 | 8EB
-  - 🇯🇵 JP-4 | 8EB
-  - 🇺🇸 US-9 | 8EB
-  - 🇯🇵 JP-5 | 8EB
-  - 🇺🇸 US-10 | 8EB
-  - 🇹🇼 TW-2 | 8EB
-  - 🇮🇩 ID-1 | 8EB
-  - 🇯🇵 JP-6 | 8EB
-  - 🇺🇸 US-11 | 8EB
-  - 🇰🇷 KR-1 | 8EB
+  - 🇸🇬 SG-2 | 8EB
   - 🇸🇬 SG-3 | 8EB
+  - 🇵🇱 PL-4 | 8EB
+  - 🇯🇵 JP-1 | 8EB
+  - 🇯🇵 JP-2 | 8EB
+  - 🇷🇺 RU-3 | 8EB
+  - 🇹🇭 TH-2 | 8EB
+  - 🇺🇸 US-3 | 8EB
+  - 🇬🇧 GB-3 | 8EB
+  - 🇳🇱 NL-2 | 8EB
+  - 🇩🇪 DE-13 | 8EB
+  - 🇷🇺 RU-4 | 8EB
+  - 🇫🇮 FI-3 | 8EB
+  - 🇪🇪 EE-1 | 8EB
+  - 🇩🇪 DE-14 | 8EB
+  - 🇳🇱 NL-3 | 8EB
+  - 🇺🇸 US-4 | 8EB
+  - 🇺🇸 US-5 | 8EB
+  - 🇺🇸 US-6 | 8EB
+  - 🇹🇷 TR-1 | 8EB
+  - 🇺🇸 US-7 | 8EB
+  - 🇺🇸 US-8 [ipv6] | 8EB
+  - 🇹🇷 TR-2 | 8EB
+  - 🇹🇷 TR-3 [ipv6] | 8EB
+  - 🇺🇸 US-9 | 8EB
+  - 🇹🇷 TR-4 | 8EB
+  - 🇺🇸 US-10 | 8EB
+  - 🇺🇸 US-11 [ipv6] | 8EB
+  - 🇹🇷 TR-5 | 8EB
+  - 🇹🇷 TR-6 [ipv6] | 8EB
   - 🇺🇸 US-12 | 8EB
   - 🇺🇸 US-13 | 8EB
-  - 🇨🇦 CA-1 | 8EB
+  - 🇺🇸 US-14 | 8EB
+  - 🇹🇷 TR-7 | 8EB
+  - 🇺🇸 US-15 | 8EB
+  - 🇺🇸 US-16 [ipv6] | 8EB
+  - 🇹🇷 TR-8 | 8EB
+  - 🇹🇷 TR-9 [ipv6] | 8EB
+  - 🇺🇸 US-17 | 8EB
+  - 🇹🇷 TR-10 | 8EB
+  - 🇺🇸 US-18 | 8EB
+  - 🇺🇸 US-19 [ipv6] | 8EB
+  - 🇹🇷 TR-11 | 8EB
+  - 🇹🇷 TR-12 [ipv6] | 8EB
 - name: 📦 9PB
   type: select
   proxies:
